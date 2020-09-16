@@ -3,7 +3,7 @@
     * [アクセス修飾子](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Access-Modifiers) ⚠️
     * [コードアクション](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Code-Actions) ⚠️
     * [IMP-Doc](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/IMP-Doc) ⚠️
-    * [semantic coloring](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Coloring) ⚠️
+    * [セマンティックカラーリング](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Coloring) ⚠️
     * [`#alias`コメント](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Alias-Comment) ⚠️
     * [`#delare`コメント](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Declare-Comment) ⚠️
 * 設定
