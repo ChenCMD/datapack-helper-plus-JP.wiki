@@ -1,6 +1,6 @@
-In case you need help about the language server from SPGoding, you can contact SPGoding directly at:
+SPGodingの言語サーバーについてサポートが必要な場合は、次の連絡先よりSPGodingに直接連絡してください:
 
 - DHP Discord Server: https://discord.gg/EbdseuS
-- Email: *(you know the name)*@outlook.com
+- Email: *(あなたは名前を知っているはず)*@outlook.com
 - GitHub Issues: https://github.com/SPGoding/datapack-language-server/issues/new
 - Twitter: https://twitter.com/SPGoding

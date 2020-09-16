@@ -23,7 +23,7 @@
     * [プラグイン](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Plugins) ❌
     * [セマンティックトークン](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Tokens) ❌
 * その他
-    * [SPGodingへのコンタクト](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki//Contact-SPGoding) ⚠️
+    * [SPGodingへのコンタクト](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Contact-SPGoding)
     * [プライバシーポリシー](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Privacy-Policy)
 - - -
 ⚠️: 未翻訳, 翻訳中
