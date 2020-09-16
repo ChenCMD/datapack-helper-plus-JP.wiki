@@ -1,1 +1,1 @@
-Redirect: [Declare Comment](Declare-Comment)
+リダイレクト: [Declare Comment](Declare-Comment)

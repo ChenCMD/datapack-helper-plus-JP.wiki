@@ -5,7 +5,7 @@
     * [IMP-Doc](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/IMP-Doc) ⚠️
     * [セマンティックカラーリング](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Coloring) ⚠️
     * [`#alias`コメント](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Alias-Comment) ⚠️
-    * [`#delare`コメント](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Declare-Comment) ⚠️
+    * [`#delare`コメント](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Declare-Comment)
 * 設定
     * [環境オプション](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Env-Options) ⚠️
     * [機能設定](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Features-Settings) ⚠️

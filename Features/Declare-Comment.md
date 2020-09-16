@@ -1,52 +1,51 @@
-- [Introduction](#introduction)
+- [初めに](#初めに)
 - [History](#history)
 
-# Introduction
+# 初めに
 
-`#declare` comments are a way to declare a resource which can be used to compute completions, rename symbols, 
-and find references/declarations. You can also use `#define` to replace `#declare` -- they all
-work exactly the same.
+`#declare`コメントは、補完, シンボル名の変更, 参照/宣言の検索に使用できるリソースを宣言する方法です。
+また、`＃define`は`＃declare`とまったく同じように動作します。
 
-The game will treat declaration comments as normal comments and simply ignore them.
+ゲーム内では宣言コメントを通常のコメントとして扱います。
 
-Syntax: `#declare|#define <type: string> <value: string>`
+構文: `#declare|#define <type: string> <value: string>`
 
 ![declaration-comments](https://raw.githubusercontent.com/SPGoding/vscode-datapack-helper-plus/master/img/declaration-comments.png)
 
-Here's a table showing how to declare or define each type of resource:
+次の表は、リソースの各タイプを宣言または定義する方法です:
 
-| Type                         | Declaration                                           | Definition                           |
-| ---------------------------- | ----------------------------------------------------- | ------------------------------------ |
-| Advancement                  | `#declare advancement <ID>`                           | An advancement file.                 |
-| Biome                        | `#declare worldgen/biome <ID>`                        | A biome file.                        |
-| Block Tag                    | `#declare tag/block <ID>`                             | A block tag file.                    |
-| Bossbar                      | `#declare bossbar <ID>`                               | `bossbar add <ID>`                   |
-| Configured Carver            | `#declare worldgen/configured_carver <ID>`            | A configured carver file.            |
-| Configured Feature           | `#declare worldgen/configured_feature <ID>`           | A configured feature file.           |
-| Configured Structure Feature | `#declare worldgen/configured_structure_feature <ID>` | A configured structure feature file. |
-| Configured Surface Builder   | `#declare worldgen/configured_surface_builder <ID>`   | A configured surface builder file.   |
-| Dimension                    | `#declare dimension <ID>`                             | A dimension file.                    |
-| Dimension Type               | `#declare dimension_type <ID>`                        | A dimension type file.               |
-| Entity                       | `#declare entity <ID>`                                | N/A                                  |
-| Entity Type Tag              | `#declare tag/entity_type <ID>`                       | An entity type tag file.             |
-| Fluid Tag                    | `#declare tag/fluid <ID>`                             | A fluid tag file.                    |
-| Function                     | `#declare function <ID>`                              | A function file.                     |
-| Function Tag                 | `#declare tag/function <ID>`                          | A function tag file.                 |
-| Item Tag                     | `#declare tag/item <ID>`                              | An item tag file.                    |
-| Loot Table                   | `#declare loot_table <ID>`                            | A loot table file.                   |
-| Objective                    | `#declare objective <ID>`                             | `scoreboard objectives add <ID>`     |
-| Predicate                    | `#declare predicate <ID>`                             | A predicate file.                    |
-| Processor List               | `#declare worldgen/processor_list <ID>`               | A processor list file.               |
-| Recipe                       | `#declare recipe <ID>`                                | A recipe file.                       |
-| Score Holder                 | `#declare score_holder <ID>`                          | N/A                                  |
-| Storage                      | `#declare storage <ID>`                               | N/A                                  |
-| Tag                          | `#declare tag <ID>`                                   | N/A                                  |
-| Team                         | `#declare team <ID>`                                  | `team add <ID>`                      |
-| Template Pool                | `#declare worldgen/template_pool <ID>`                | A template pool file.                |
+| 種類                         | 宣言の構文                                            | 本来の定義方法                               |
+| ---------------------------- | ----------------------------------------------------- | -------------------------------------------- |
+| Advancement                  | `#declare advancement <ID>`                           | `advancements/<ID>`                          |
+| Biome                        | `#declare worldgen/biome <ID>`                        | `worldgen/biome/<ID>`                        |
+| Block Tag                    | `#declare tag/block <ID>`                             | `tags/blocks/<ID>`                           |
+| Bossbar                      | `#declare bossbar <ID>`                               | `bossbar add <ID>`                           |
+| Configured Carver            | `#declare worldgen/configured_carver <ID>`            | `worldgen/configured_carver/<ID>`            |
+| Configured Feature           | `#declare worldgen/configured_feature <ID>`           | `worldgen/configured_feature/<ID>`           |
+| Configured Structure Feature | `#declare worldgen/configured_structure_feature <ID>` | `worldgen/configured_structure_feature/<ID>` |
+| Configured Surface Builder   | `#declare worldgen/configured_surface_builder <ID>`   | `worldgen/configured_surface_builder/<ID>`   |
+| Dimension                    | `#declare dimension <ID>`                             | `dimension/<ID>`                             |
+| Dimension Type               | `#declare dimension_type <ID>`                        | `dimension_type/<ID>`                        |
+| Entity                       | `#declare entity <ID>`                                | 無し                                         |
+| Entity Type Tag              | `#declare tag/entity_type <ID>`                       | `tags/entity_types/<ID>`                     |
+| Fluid Tag                    | `#declare tag/fluid <ID>`                             | `tags/fluids/<ID>`                           |
+| Function                     | `#declare function <ID>`                              | `functions/<ID>`                             |
+| Function Tag                 | `#declare tag/function <ID>`                          | `tags/functions/<ID>`                        |
+| Item Tag                     | `#declare tag/item <ID>`                              | `tags/items/<ID>`                            |
+| Loot Table                   | `#declare loot_table <ID>`                            | `loot_tables/<ID>`                           |
+| Objective                    | `#declare objective <ID>`                             | `scoreboard objectives add <ID>`             |
+| Predicate                    | `#declare predicate <ID>`                             | `predicates/<ID>`                            |
+| Processor List               | `#declare worldgen/processor_list <ID>`               | `worldgen/processor_list/<ID>`               |
+| Recipe                       | `#declare recipe <ID>`                                | `recipes/<ID>`                               |
+| Score Holder                 | `#declare score_holder <ID>`                          | 無し                                         |
+| Storage                      | `#declare storage <ID>`                               | 無し                                         |
+| Tag                          | `#declare tag <ID>`                                   | 無し                                         |
+| Team                         | `#declare team <ID>`                                  | `team add <ID>`                              |
+| Template Pool                | `#declare worldgen/template_pool <ID>`                | `worldgen/template_pool/<ID>`                |
 
 # History
 
-| Version                                                                                | Description                                                                                                        |
-| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| [1.1.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.1.0)      | Added `#define` comment.                                                                                           |
-| [3.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-3.0.0) | Renamed `#define` to `#declare`. <br>Added `#define` as an alias of `#declare`. <br>All kind of resources can be declared. |
+| バージョン                                                                             | 説明                                                                                                                            |
+| -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| [1.1.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.1.0)      | `#define`コメントの追加.                                                                                                        |
+| [3.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-3.0.0) | `#define` から `#declare`に名称を変更<br>`#declare`のエイリアスとして`#define`を追加.<br>全てのリソースタイプを宣言できるように |
