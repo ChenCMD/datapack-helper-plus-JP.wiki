@@ -9,7 +9,7 @@
 * 設定
     * 環境オプション [未翻訳]
     * 機能設定 [未翻訳]
-    * 校閲* [Home](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Home)
+    * 校閲 [未翻訳]
 * 機能
     * アクセス修飾子 [未翻訳]
     * コードアクション [未翻訳]
