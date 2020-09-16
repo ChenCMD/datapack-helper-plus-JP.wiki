@@ -21,7 +21,7 @@
     * [コマンド](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Commands) ❌
     * [翻訳コード](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Locale-Codes) ❌
     * [プラグイン](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Plugins) ❌
-    * [Semantic Tokens](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Tokens) ❌
+    * [セマンティックトークン](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Tokens) ❌
 * その他
     * [SPGodingへのコンタクト](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki//Contact-SPGoding) ⚠️
     * [プライバシーポリシー](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Privacy-Policy) ⚠️
