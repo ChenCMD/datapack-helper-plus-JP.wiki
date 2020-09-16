@@ -1,15 +1,15 @@
-# Do you collect my personal information?
+# 私の個人情報を収集しますか？
 
-No.
+いいえ。
 
-# What kinds of information do you collect?
+# どのような情報を収集していますか？
 
-Nothing.
+何もしていない。
 
-# Where and how the collected data is stored?
+# 収集したデータはどこにどのように保存されますか？
 
-In nowhere. By no way.
+どこにも。まさか。
 
-# Which third parties are the collected data shared with?
+# 収集されたデータはどの第三者と共有されますか？
 
-Nobody.
+だれとも。
