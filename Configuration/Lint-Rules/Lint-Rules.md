@@ -1,9 +1,9 @@
-There are many lint rules provided by DHP for `mcfunction` files,
-which are put under the `datapack.lint.*` config section.
+`mcfunction`ファイルのためのたくさんのルールがDHPによって提供されています。
+これらは設定セクションの`datapack.lint.*`以下に配置されます。
 
-# 🎨 Stylistic Rules
+# 🎨 校閲ルール
 
-These rules are used when you are formatting your functions to enforce a consistent style.
+これらのルールは、一貫性を保つためにfunctionをフォーマットするときに使用されます。
 
 - 🎨 [`blockStateBracketSpacing`](blockStateBracketSpacing)
 - 🎨 [`blockStateCommaSpacing`](blockStateCommaSpacing)
@@ -33,11 +33,10 @@ These rules are used when you are formatting your functions to enforce a consist
 - 🎨 [`selectorTrailingComma`](selectorTrailingComma)
 - 🎨 [`timeOmitTickUnit`](timeOmitTickUnit)
 
-# ⚠️ Diagnostic Rules
+# ⚠️ 診断ルール
 
-These rules are used for computing diagnostics. Some violations of these rules can be fixed by Code Actions automatically.
-
-All the values of diagnostic rules should be put in an array where the first element represents the severity and the second element represents the value.
+これらのルールは診断の処理に使用されています。いくつかの違反はコードアクションによって自動的に修正が可能です。
+診断ルールのすべての設定は、最初の要素が重大度を表し、2番目の要素が値を表す配列に入れる必要があります。
 
 ```json
 {
@@ -45,14 +44,14 @@ All the values of diagnostic rules should be put in an array where the first ele
 }
 ```
 
-The severity could be one of the following values:
+重大度は、次のいずれかの値になります:
 
 - `hint`: displayed as gray dash lines in VSCode.
 - `information`: displayed as blue lines in VSCode.
 - `warning`: displayed as yellow lines in VSCode.
 - `error`: displayed as red lines in VSCode.
 
-Alternatively, you can set the whole rule to `null` to disable it. 
+全体のルールに`null`を適用することで、無効化することも可能です。
 
 ```json
 {
