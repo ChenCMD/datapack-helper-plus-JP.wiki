@@ -15,14 +15,14 @@
 
 # コードアクションの一覧
 
-| Key                             | Name                                           | 修正前の例                   | 修正後の例                                                                                                                                      |
+| Key                             | Name                                           | 修正前の例                   | 修正後の例                                                                                                                                     |
 | ------------------------------- | ---------------------------------------------- | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
 | `block-state-sort-keys`         | Sort block state                               | -                            | To the order specified in [`datapack.lint.blockStateSortKeys`](https://github.com/SPGoding/datapack-language-server/wiki/blockStateSortKeys)   |
-| `fix-file`                      | 現在のファイル内の自動修正可能な全エラーを修正 | 大量のエラー                 | エラーが少なくなったファイル                                                                                                                      |
-| `fix-workspace`                 | ワークスペース内の自動修正可能な全エラーを修正 | 大量のエラー                 | エラーが少なくなったワークスペース                                                                                                               |
+| `fix-file`                      | 現在のファイル内の自動修正可能な全エラーを修正 | 大量のエラー                 | エラーが少なくなったファイル                                                                                                                   |
+| `fix-workspace`                 | ワークスペース内の自動修正可能な全エラーを修正 | 大量のエラー                 | エラーが少なくなったワークスペース                                                                                                             |
 | `id-attribute-datafix`          | attribute名を1.16のものに更新                  | `"generic.maxHealth"`        | `"generic.max_health"`                                                                                                                         |
 | `id-complete-default-namespace` | デフォルトの名前空間を補完                     | `foo`                        | `minecraft:foo`                                                                                                                                |
-| `id-create-file`                | %0%を同データパック内に作成                    | 存在しないファイル           | 新規作成されたファイル                                                                                                                           |
+| `id-create-file`                | %0%を同データパック内に作成                    | 存在しないファイル           | 新規作成されたファイル                                                                                                                         |
 | `id-omit-default-namespace`     | デフォルトの名前空間を省略                     | `minecraft:foo`              | `foo`                                                                                                                                          |
 | `id-zombified-piglin-datafix`   | IDをゾンビピグリンのものへ変更                 | `zombie_pigman`              | `zombified_piglin`                                                                                                                             |
 | `nbt-compound-sort-keys`        | Sort NBT compound tag                          | -                            | To the order specified in [`datapack.lint.nbtCompoundSortKeys`](https://github.com/SPGoding/datapack-language-server/wiki/nbtCompoundSortKeys) |
