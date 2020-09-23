@@ -1,10 +1,10 @@
-- [Introduction](#introduction)
+- [はじめに](#はじめに)
 - [History](#history)
 
-# Introduction
+# はじめに
 
-`#alias` comments are a way to define a string that will be shown in the completion list for specific arguments,
-which will insert a different value when selected.
+`#alias`コメントは、特定の引数の完了リストに表示される文字列を定義します。
+選択すると、別の値が挿入されます。
 
 Syntax: `#alias <type: string> <alias: string> <value: string>`
 
@@ -12,6 +12,6 @@ Syntax: `#alias <type: string> <alias: string> <value: string>`
 
 # History
 
-| Version                                                                                | Description             |
+| Version                                                                                | 説明                    |
 | -------------------------------------------------------------------------------------- | ----------------------- |
-| [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0) | Added `#alias` comment. |
+| [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0) | `#alias`コメントを追加。|
