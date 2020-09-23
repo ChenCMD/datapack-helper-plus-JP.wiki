@@ -1,13 +1,13 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-Show diagnostics for particle types that don't exist in the registry.
+レジストリ内に存在していないparticleに対して警告を表示する。
 
-- (`"always"`): show diagnostics for all unknown IDs
-- (`"only-default-namespace"`): only show diagnostics for unknown IDs that are under the default namespace (`minecraft`).
+- (`"always"`): 不明なIDに対して警告する。
+- (`"only-default-namespace"`):デフォルトのネームスペース(`minecraft`)以下の不明なIDに対してのみ警告する。
 
-# Examples
+# 例
 
 ## Default
 
@@ -17,7 +17,7 @@ Show diagnostics for particle types that don't exist in the registry.
 }
 ```
 
-## Disabled
+## 無効化
 
 ```json
 {
@@ -27,4 +27,4 @@ Show diagnostics for particle types that don't exist in the registry.
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

@@ -1,15 +1,15 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Whether to quote string arguments or not.
+文字列の要素に引用符を必要とするかどうか。
 
-- (`false`): only quotes when necessary.
-- (`true`): always quotes.
+- (`false`): 必要なときのみ引用符で囲む。
+- (`true`): 常に引用符で囲む。
 
-# Examples
+# 例
 
 ## Default
 
@@ -19,7 +19,7 @@ Whether to quote string arguments or not.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 datapack enable vanilla
 datapack enable "vanilla"
@@ -34,13 +34,13 @@ datapack enable "file/xxx.zip"
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 datapack enable vanilla
 datapack enable "file/xxx.zip"
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 datapack enable "vanilla"
 ```
@@ -53,17 +53,17 @@ datapack enable "vanilla"
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 datapack enable "vanilla"
 datapack enable "file/xxx.zip"
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 datapack enable vanilla
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

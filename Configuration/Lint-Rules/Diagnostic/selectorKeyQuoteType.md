@@ -4,7 +4,7 @@
 
 🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Enforce the type of entity selector key quotation marks.
+セレクターの引用符の種類を強制する。
 
 - (`"always single"`): 常に一重引用符を使用する (`'`).
 - (`"always double"`): 常に二重引用符を使用する (`"`).

@@ -1,14 +1,14 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Show diagnostics for recipes that don't exist in neither the current workspace nor the vanilla datapack (if the `env.dependsOnVanilla` config is set to `true`).
+現在のデータパック、またはバニラのデータパックに存在しないrecipe(コンフィグから`env.dependsOnVanilla`を`true`にしている場合)に対して警告を表示します。
 
 - (`true`)
 
-# Examples
+# 例
 
 ## Default
 
@@ -28,4 +28,4 @@ Show diagnostics for recipes that don't exist in neither the current workspace n
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。
