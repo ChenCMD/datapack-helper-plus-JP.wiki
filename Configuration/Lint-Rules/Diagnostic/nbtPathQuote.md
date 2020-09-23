@@ -1,15 +1,15 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Whether to quote keys in NBT paths or not.
+NBTPathのキーに引用符を必要とするかどうか。
 
-- (`false`): only quotes when necessary.
-- (`true`): always quotes.
+- (`false`): 必要なときのみ引用符で囲む。
+- (`true`): 常に引用符で囲む。
 
-# Examples
+# 例
 
 ## Default
 
@@ -19,7 +19,7 @@ Whether to quote keys in NBT paths or not.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 data get entity @s Invisible
 data get entity @s "Invisible"
@@ -34,13 +34,13 @@ data get entity @s "this is crazy"
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 data get entity @s Invisible
 data get entity @s "this is crazy"
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 data get entity @s "Invisible"
 ```
@@ -53,13 +53,13 @@ data get entity @s "Invisible"
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 data get entity @s "Invisible"
 data get entity @s "this is crazy"
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 data get entity @s Invisible
 ```

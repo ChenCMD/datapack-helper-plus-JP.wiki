@@ -1,12 +1,12 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-Show diagnostics for NBT lists that don't have the required amount of tags in it.
+必要な数のタグが含まれていないNBTリストの診断を表示します。
 
 - (`true`)
 
-# Examples
+# 例
 
 ## Default
 

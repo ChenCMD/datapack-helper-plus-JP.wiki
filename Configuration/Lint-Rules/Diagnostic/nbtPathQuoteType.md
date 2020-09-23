@@ -1,17 +1,17 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Enforce the type of NBT path key quotation marks. Because of [MC-175504](https://bugs.mojang.com/browse/MC-175504) you should _never_ use single quotes for NBT path keys.
+NBTPathのキーの引用符の種類を強制する。 バグ[(MC-175504)](https://bugs.mojang.com/browse/MC-175504)が存在するため、NBTPathのキーには一重引用符を使用しないでください。
 
-- (`"always single"`): always uses single quotation marks (`'`).
-- (`"always double"`): always uses double quotation marks (`"`).
-- (`"prefer single"`): always uses single quotation marks (`'`) unless there are single quotation marks in the string.
-- (`"prefer double"`): always uses double quotation marks (`"`) unless there are double quotation marks in the string.
+- (`"always single"`): 常に一重引用符を使用する (`'`).
+- (`"always double"`): 常に二重引用符を使用する (`"`).
+- (`"prefer single"`): 常に一重引用符を使用する (`'`)文字列内に一重引用符が存在していない場合
+- (`"prefer double"`): 常に二重引用符を使用する (`"`)文字列内に二重引用符が存在していない場合。
 
-# Examples
+# 例
 
 ## Default
 
@@ -21,19 +21,19 @@ Enforce the type of NBT path key quotation marks. Because of [MC-175504](https:/
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 data get entity @s "Inventory"
 data get entity @s "crazy\"key"
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 data get entity @s 'Inventory'
 data get entity @s 'crazy"key'
 ```
 
-## Disabled
+## 無効化
 
 ```json
 {
@@ -41,7 +41,7 @@ data get entity @s 'crazy"key'
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 data get entity @s "Inventory"
 data get entity @s "crazy\"key"
@@ -51,4 +51,4 @@ data get entity @s 'crazy"key'
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

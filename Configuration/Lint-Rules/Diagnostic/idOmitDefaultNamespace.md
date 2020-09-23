@@ -1,14 +1,14 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、診断機能によって使用される診断ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: このルール違反はコードアクションによって修正可能です。
 
-Whether or not the default namespaces in namespaced IDs should be omitted. No matter what the setting is, namespaces in predicates (e.g. `nbt` selector argument, `execute if data`) should always be kept.
+名前空間のデフォルト名前空間を省略するかどうか。設定に関係なく`nbt`セレクター引数や、`execute if data`等の名前空間は常に保持される必要があります。
 
-- (boolean)
+- (boolean型)
 
-# Examples
+# 例
 
 ## Default
 
@@ -18,7 +18,7 @@ Whether or not the default namespaces in namespaced IDs should be omitted. No ma
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon armor_stand ~ ~ ~ {ArmorItems: [{Count: 1b, id: "stone"}, {}]}
 summon minecraft:armor_stand ~ ~ ~ {ArmorItems: [{Count: 1b, id: "minecraft:stone"}, {}]}
@@ -26,7 +26,7 @@ kill @e[type=armor_stand,nbt={ArmorItems: [{Count: 1b, id: "minecraft:stone"}, {
 kill @e[type=minecraft:armor_stand,nbt={ArmorItems: [{Count: 1b, id: "minecraft:stone"}, {}]}]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 kill @e[nbt={ArmorItems: [{Count: 1b, id: "stone"}, {}]}]
 ```
@@ -39,13 +39,13 @@ kill @e[nbt={ArmorItems: [{Count: 1b, id: "stone"}, {}]}]
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon armor_stand ~ ~ ~ {ArmorItems: [{Count: 1b, id: "stone"}, {}]}
 kill @e[type=armor_stand,nbt={ArmorItems: [{Count: 1b, id: "minecraft:stone"}, {}]}]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {ArmorItems: [{Count: 1b, id: "minecraft:stone"}, {}]}
 kill @e[type=minecraft:armor_stand,nbt={ArmorItems: [{Count: 1b, id: "minecraft:stone"}, {}]}]
@@ -60,13 +60,13 @@ kill @e[type=armor_stand,nbt={ArmorItems: [{Count: 1b, id: "stone"}, {}]}]
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {ArmorItems: [{Count: 1b, id: "minecraft:stone"}, {}]}
 kill @e[type=minecraft:armor_stand,nbt={ArmorItems: [{Count: 1b, id: "minecraft:stone"}, {}]}]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon armor_stand ~ ~ ~ {ArmorItems: [{Count: 1b, id: "stone"}, {}]}
 kill @e[type=armor_stand,nbt={ArmorItems: [{Count: 1b, id: "stone"}, {}]}]
@@ -74,4 +74,4 @@ kill @e[type=armor_stand,nbt={ArmorItems: [{Count: 1b, id: "stone"}, {}]}]
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

@@ -1,14 +1,14 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-Show diagnostics for NBT arrays that don't have the required amount of tags in it.
+必要な数のタグが含まれていないNBT arrayの診断を表示します。
 
 - (`true`)
 
-# Examples
+# 例
 
-## Default
+## デフォルト
 
 ```json
 {
@@ -16,7 +16,7 @@ Show diagnostics for NBT arrays that don't have the required amount of tags in i
 }
 ```
 
-## Disabled
+## 無効化
 
 ```json
 {

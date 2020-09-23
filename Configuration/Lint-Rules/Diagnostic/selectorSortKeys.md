@@ -1,17 +1,17 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Enforce the values in an entity selector to be sorted by the keys.
+セレクターの引数の順番を強制するかどうか。
 
-- (string[]): sorted by the specific order. Values ending with `Neg` will be used to sort the 
-  negative version of that type. e.g. `type` represents `type=xxx`, while `typeNeg` represents `type=!xxx`.
-  Please make sure that all the possible keys are mentioned in the setting, or they might lose after
-  you perform code actions!
+- (string[]): 特定の順序でソートされます。 `Neg`で終わる値は、その型の否定的なバージョンです。
+  例えば、`type`は`type=xxx`を表し、`typeNeg`は`type=!xxx`を表します。
 
-# Examples
+  設定で指定可能な全てのキーが指定されていることを確認してください。指定されていない場合は、コードアクションを実行します。
+
+# 例
 
 ## Default
 
@@ -21,23 +21,23 @@ Enforce the values in an entity selector to be sorted by the keys.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 kill @e[type=minecraft:zombie, tag=foo]
 kill @e[tag=foo, type=minecraft:zombie]
 ```
 
-## Performance
+## パフォーマンス
 
-This is partially based on the research by vdvman1 at https://minecraftcommands.github.io/commanders-handbook/selector-argument-order.
+これは、部分的にvdvman1氏の研究にも基づいています。 https://minecraftcommands.github.io/commanders-handbook/selector-argument-order.
 
 ```json
 {
     "selectorSortKeys": [
-        "warning", 
+        "warning",
         [
             "sort", "limit",
-            "type", "gamemode", "gamemodeNeg", "level", "team", "teamNeg", 
+            "type", "gamemode", "gamemodeNeg", "level", "team", "teamNeg",
             "typeNeg", "tag", "tagNeg", "name", "nameNeg", "predicate", "predicateNeg",
             "scores", "advancements", "nbt", "nbtNeg",
             "x", "y", "z", "dx", "dy", "dz", "distance", "x_rotation", "y_rotation"
@@ -46,16 +46,16 @@ This is partially based on the research by vdvman1 at https://minecraftcommands.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 kill @e[type=minecraft:zombie, tag=foo]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 kill @e[tag=foo, type=minecraft:zombie]
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

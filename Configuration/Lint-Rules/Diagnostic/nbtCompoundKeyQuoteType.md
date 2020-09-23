@@ -1,17 +1,17 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Enforce the type of NBT compound key quotation marks.
+NBT compoundのキーの引用符の種類を強制する。
 
-- (`"always single"`): always uses single quotation marks (`'`).
-- (`"always double"`): always uses double quotation marks (`"`).
-- (`"prefer single"`): always uses single quotation marks (`'`) unless there are single quotation marks in the string.
-- (`"prefer double"`): always uses double quotation marks (`"`) unless there are double quotation marks in the string.
+- (`"always single"`): 常に一重引用符を使用する (`'`).
+- (`"always double"`): 常に二重引用符を使用する (`"`).
+- (`"prefer single"`): 常に一重引用符を使用する (`'`)文字列内に一重引用符が存在していない場合。
+- (`"prefer double"`): 常に二重引用符を使用する (`"`)文字列内に二重引用符が存在していない場合。
 
-# Examples
+# 例
 
 ## Default
 
@@ -21,14 +21,14 @@ Enforce the type of NBT compound key quotation marks.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {"Invisible": 1b}
 summon minecraft:armor_stand ~ ~ ~ {"crazy'key": 1b}
 summon minecraft:armor_stand ~ ~ ~ {'crazy"key': 1b}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {'Invisible': 1b}
 summon minecraft:armor_stand ~ ~ ~ {'crazy\'key': 1b}
@@ -43,21 +43,21 @@ summon minecraft:armor_stand ~ ~ ~ {"crazy\"key": 1b}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {"Invisible": 1b}
 summon minecraft:armor_stand ~ ~ ~ {"crazy'key": 1b}
 summon minecraft:armor_stand ~ ~ ~ {"crazy\"key": 1b}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {'Invisible': 1b}
 summon minecraft:armor_stand ~ ~ ~ {'crazy\'key': 1b}
 summon minecraft:armor_stand ~ ~ ~ {'crazy"key': 1b}
 ```
 
-## Disabled
+## 無効化
 
 ```json
 {
@@ -65,7 +65,7 @@ summon minecraft:armor_stand ~ ~ ~ {'crazy"key': 1b}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {"Invisible": 1b}
 summon minecraft:armor_stand ~ ~ ~ {'Invisible': 1b}
@@ -77,4 +77,4 @@ summon minecraft:armor_stand ~ ~ ~ {'crazy"key': 1b}
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

@@ -1,8 +1,8 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-Enforce a consistent scoreboard objective naming convention.
+スコアボードオブジェクトに一貫した命名規則を適用します。
 
 - (`"camelCase"`)
 - (`"PascalCase"`)
@@ -10,7 +10,7 @@ Enforce a consistent scoreboard objective naming convention.
 - (`"SCREAMING_SNAKE_CASE"`)
 - (`"kebab-case"`)
 
-# Examples
+# 例
 
 ## Default
 
@@ -20,7 +20,7 @@ Enforce a consistent scoreboard objective naming convention.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 scoreboard objectives add testObjective dummy
 scoreboard objectives add TestObjective dummy
@@ -37,12 +37,12 @@ scoreboard objectives add test-objective dummy
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 scoreboard objectives add testObjective dummy
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 scoreboard objectives add TestObjective dummy
 scoreboard objectives add test_objexctive dummy
@@ -52,4 +52,4 @@ scoreboard objectives add test-objective dummy
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

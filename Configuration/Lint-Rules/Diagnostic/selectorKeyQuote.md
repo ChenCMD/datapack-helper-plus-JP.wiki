@@ -1,15 +1,15 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Whether to quote entity selector keys or not.
+セレクターの引数に引用符を必要とするかどうか。
 
-- (`false`): never quotes.
-- (`true`): always quotes.
+- (`false`): 引用符で囲まない。
+- (`true`): 常に引用符で囲む。
 
-# Examples
+# 例
 
 ## Default
 
@@ -19,7 +19,7 @@ Whether to quote entity selector keys or not.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 kill @e[tag=foo]
 kill @e["tag"=foo]
@@ -33,12 +33,12 @@ kill @e["tag"=foo]
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 kill @e[tag=foo]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 kill @e["tag"=foo]
 ```
@@ -51,16 +51,16 @@ kill @e["tag"=foo]
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 kill @e["tag"=foo]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 kill @e[tag=foo]
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

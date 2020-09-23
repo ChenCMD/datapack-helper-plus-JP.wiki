@@ -1,8 +1,8 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-Enforce a consistent entity tag naming convention.
+タグに一貫した命名規則を適用します。
 
 - (`"camelCase"`)
 - (`"PascalCase"`)
@@ -10,7 +10,7 @@ Enforce a consistent entity tag naming convention.
 - (`"SCREAMING_SNAKE_CASE"`)
 - (`"kebab-case"`)
 
-# Examples
+# 例
 
 ## Default
 
@@ -20,7 +20,7 @@ Enforce a consistent entity tag naming convention.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 tag @s add testObjective
 tag @s add TestObjective
@@ -37,12 +37,12 @@ tag @s add test-objective
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 tag @s add test_objective
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 tag @s add testObjective
 tag @s add TestObjective
@@ -52,4 +52,4 @@ tag @s add test-objective
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

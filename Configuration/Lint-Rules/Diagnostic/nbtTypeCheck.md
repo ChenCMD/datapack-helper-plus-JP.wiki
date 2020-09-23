@@ -1,15 +1,15 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Check the types of the NBT values.
+NBTの値の型を確認する。
 
-- (`"strictly"`): the type of your NBT values should match _exactly_ what they should be.
-- (`"loosely"`): bytes, shorts, longs, floats, and doubles can be written as integers as long as they are not in an NBT predicate.
+- (`"strictly"`): NBT値のタイプは、**正確**に一致する必要があります。
+- (`"loosely"`): bytes、shorts、longs、floats、doublesは、NBT述部にない限り、整数として書き込むことができます。
 
-# Examples
+# 例
 
 ## Default
 
@@ -19,14 +19,14 @@ Check the types of the NBT values.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1}
 execute if entity @e[type=minecraft:armor_stand,nbt={Invisible: 1b}]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: "haha"}
 execute if entity @e[type=minecraft:armor_stand,nbt={Invisible: 1}]
@@ -40,20 +40,20 @@ execute if entity @e[type=minecraft:armor_stand,nbt={Invisible: 1}]
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}
 execute if entity @e[type=minecraft:armor_stand,nbt={Invisible: 1b}]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: "haha"}
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1}
 execute if entity @e[type=minecraft:armor_stand,nbt={Invisible: 1}]
 ```
 
-## Disabled
+## 無効化
 
 ```json
 {
@@ -61,7 +61,7 @@ execute if entity @e[type=minecraft:armor_stand,nbt={Invisible: 1}]
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: "haha"}
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}

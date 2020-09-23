@@ -1,89 +1,103 @@
-# Introduction
+* [はじめに](#はじめに)
+* [切り替え](#切り替え)
+* [技術的な情報](#技術的な情報)
+    * [凡例](#凡例)
+        * [セマンティックトークンタイプ](#セマンティックトークンタイプ)
+        * [セマンティックトークン修飾子](#セマンティックトークン修飾子)
+     * [推奨されるデフォルトスタイル](#推奨されるデフォルトスタイル)
+* [FAQ](#FAQ)
+    * [Q: 私はVSCodeを使っているのですが、mcfunctionへのシンタックスハイライトを行うArcensoth氏の'language-mcfunction'はまだ使用可能ですか？](#Q:-私はVSCodeを使っているのですが、mcfunctionへのシンタックスハイライトを行うArcensoth氏の'language-mcfunction'はまだ使用可能ですか？)
+    * [Q: 私はVSCodeを使っているのですが、色のカスタムはできますか？デフォルトの色はキライ！](#Q:-私はVSCodeを使っているのですが、色のカスタムはできますか？デフォルトの色はキライ！)
+    * [Q: セマンティックカラーリングをオフにできますか？](#Q:-セマンティックカラーリングをオフにできますか？)
+* [History](#History)
 
-Semantic coloring is a technic which can highlight your commands in different colors according to the semantic meaning of command arguments.
+# はじめに
+
+セマンティックカラーリングは、コマンド引数に意味のあるさまざまな色で強調表示できる機能です。
 
 ![semantic-coloring](https://raw.githubusercontent.com/SPGoding/vscode-datapack-helper-plus/master/img/semantic-coloring.png)
 
-# Toggle
+# 切り替え
 
-You can toggle the `datapack.features.semanticColoring` setting to enable/disable semantic coloring of DHP.
+`datapack.features.semanticColoring`設定を切り替えて、DHPのセマンティックカラーリングを有効/無効にすることができます。
 
-Also, if you're using VS Code, please make sure that the `editor.semanticHighlighting.enabled` setting is set to `true`
-if you want to experience this feature, otherwise the editor won't render these colors.
+また、VSCodeを使用している場合は`editor.semanticHighlighting.enabled`が`true`に設定されていることを確認してください
+trueにしないとエディターはこれらの色をレンダリングしません。
 
-# Technical Details
+# 技術的な情報
 
-- [LSP reference](https://github.com/microsoft/vscode-languageserver-node/blob/master/testbed/server/src/server.ts#L476)
-- [TextMate scope conventiion](https://macromates.com/manual/en/language_grammars#naming_conventions)
+* [LSPの参照箇所](https://github.com/microsoft/vscode-languageserver-node/blob/master/testbed/server/src/server.ts#L476)
+* [TextMateスコープの規則](https://macromates.com/manual/en/language_grammars#naming_conventions)
 
-## Legend
-### Semantic Token Types
-- `annotation`
-- `boolean`
-- `comment`
-- `entity`
-- `keyword`
-- `literal`
-- `namespacedID`
-- `number`
-- `operator`
-- `property`
-- `string`
-- `type`
-- `variable`
-- `vector`
+## 凡例
+### セマンティックトークンタイプ
+* `annotation`
+* `boolean`
+* `comment`
+* `entity`
+* `keyword`
+* `literal`
+* `namespacedID`
+* `number`
+* `operator`
+* `property`
+* `string`
+* `type`
+* `variable`
+* `vector`
 
-### Semantic Token Modifiers
-- `declaration`
-- `deprecated`
-- `documentation`
-- `firstArgument`
+### セマンティックトークン修飾子
+* `declaration`
+* `deprecated`
+* `documentation`
+* `firstArgument`
 
-## Recommended Default Styles
-| Semantic Token Selector | TextMate Scope | Note |
-| - | - | - |
-| `annotation` | `markup.heading.annotation.mcfunction` | A doc comment annotation |
-| `boolean` | `constant.language.boolean.mcfunction` | A boolean value |
-| `comment` | N/A | - |
-| `entity` | `support.class.entity.mcfunction` | An entity or a score holder |
-| `keyword` | N/A | `..` in number ranges and time units |
-| `literal` | `keyword.other.mcfunction` | A literal argument |
-| `literal.firstArgument` | `keyword.control.mcfunction` | A literal argument which is also the first argument |
-| `namespacedID` | `entity.name.function` | A namespaced ID |
-| `number` | N/A | - |
-| `operator` | N/A | `matches`, `=`, `/=`, etc. |
-| `property` | N/A | entity selector arguments keys, block property keys, NBT compound tag keys, and NBT path keys |
-| `string` | N/A | - |
-| `type` | N/A | Item slots, scoreboard slots, and objective criteria |
-| `variable` | N/A | Objectives, teams, and tags |
-| `vector` | `constant.numeric.vector.mcfunction` | A vector |
+## 推奨されるデフォルトスタイル
+| Semantic Token Selector | TextMate Scope                         | 備考                                                                                          |
+| ----------------------- | -------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `annotation`            | `markup.heading.annotation.mcfunction` | docコメントのアノテーション                                                                   |
+| `boolean`               | `constant.language.boolean.mcfunction` | boolean値                                                                                     |
+| `comment`               | N/A                                    |                                                                                               |
+| `entity`                | `support.class.entity.mcfunction`      | entityもしくはscore保持者                                                                     |
+| `keyword`               | N/A                                    | 数値範囲を指定する`..`とtimeの単位                                                            |
+| `literal`               | `keyword.other.mcfunction`             | リテラル引数                                                                                  |
+| `literal.firstArgument` | `keyword.control.mcfunction`           | 最初のリテラル引数                                                                            |
+| `namespacedID`          | `entity.name.function`                 | 名前空間ID                                                                                    |
+| `number`                | N/A                                    |                                                                                               |
+| `operator`              | N/A                                    | `matches`, `=`, `/=`など                                                                      |
+| `property`              | N/A                                    | エンティティセレクタ引数キー, ブロックプロパティキー, NBT複合タグキー, およびNBTパスキー      |
+| `string`                | N/A                                    |                                                                                               |
+| `type`                  | N/A                                    | アイテムのslots, スコアボードのslots, スコアボードのcriteria                                  |
+| `variable`              | N/A                                    | Objectives, teams, tags                                                                       |
+| `vector`                | `constant.numeric.vector.mcfunction`   | 座標                                                                                          |
 
-* `N/A` means that this token is a built-in token in LSP and should have default styles already.
+* `N/A`は、このトークンが言語サーバープロトコルに組み込まれたトークンであり、すでにデフォルトのスタイルを持っているはずであることを意味します。
 
 # FAQ
 
-## Q: I'm using VS Code. Can I still install Arcensoth's language-mcfunction, another VS Code extension that provides syntax highlighting for mcfunctions?
+## Q: 私はVSCodeを使っているのですが、mcfunctionへのシンタックスハイライトを行うArcensoth氏の'language-mcfunction'はまだ使用可能ですか？
 
-Yes, and we _encourage_ you to do so! [Arcensoth](https://github.com/Arcensoth)'s [language-mcfunction](https://github.com/Arcensoth/language-mcfunction) extension. The language-mcfunction extension uses TextMate grammar that is based on regular expressions and computed on client side, while the language server's semantic coloring is based on semantic tokens and computed on server side. As a result, the process time of [language-mcfunction](https://github.com/Arcensoth/language-mcfunction) is _much shorter_ than the language server. By using both extensions, you can get immediate feedback from Arcensoth's extension while typing commands, which might be replaced with a more accurate color provided by the language server.
+ぜひどうぞ。私達は[Arcensoth](https://github.com/Arcensoth)氏の[language-mcfunction](https://github.com/Arcensoth/language-mcfunction)拡張機能を使うことをおすすめします。language-mcfunction拡張機能では正規表現に基づいてクライアント側で処理されるTextMate文法を使用していますが、言語サーバーのセマンティックカラーリングはセマンティックトークンに基づいてサーバー側で処理されます。
+その結果、language-mcfunctionの処理速度はDHPよりもはるかに高速です。language-mcfunctionとDHP両方を使うことでコマンドを入力している間にlanguage-mcfunctionよりフィードバックをすぐに得ることができ、その後言語サーバーより提供される正確な色に置換されるかもしれません。
 
-Also, there are some drawbacks of the semantic coloring provided by the language server, mostly by design:
-- The language server doesn't provide coloring for text components, while Arcensoth's [language-mcfunction](https://github.com/Arcensoth/language-mcfunction) does. This is because the server uses VS Code's [vscode-json-languageservice](https://www.npmjs.com/package/vscode-json-languageservice) package to provide completions and validations for text components, which doesn't support semantic coloring.
-- The language server doesn't provide coloring for punctuations, like the brackets and commas in entity selectors, while Arcensoth's [language-mcfunction](https://github.com/Arcensoth/language-mcfunction) does.
+また、言語サーバが提供するセマンティックカラーリングにはいくつかの欠点がありますが、これは主に設計上の問題です。
+* テキストコンポーネントの色付け をArcensothの[language-mcfunction](https://github.com/Arcensoth/language-mcfunction)は提供していますが、言語サーバは提供していません。これは、言語サーバーがVSCodeの[vscode-json-languageservice](https://www.npmjs.com/package/vscode-json-languageservice)パッケージを使用してテキストコンポーネントの補完と検証を提供しているためで、セマンティックカラーリングをサポートしていないからです。
+* エンティティセレクタの括弧やコンマのような句読点の色付け をArcensothの[language-mcfunction](https://github.com/Arcensoth/language-mcfunction) は提供していますが、言語サーバーは提供していません。
 
-### Q: I'm using VS Code. Can I custom the colors? They are ugly!
+### Q: 私はVSCodeを使っているのですが、色のカスタムはできますか？デフォルトの色はちょっと…
 
-Yes, for sure! In fact the language server doesn't provide any actual _colors_; it only provides several semantic _tokens_ that will be interpreted to different colors by your theme in VS Code.
+もちろん！ 実際のところ、言語サーバーが提供している色は抽象的です。VSCodeのテーマのセマンティックトークンに基づいた色を使用しています。
 
-You can see VS Code's [documentation](https://github.com/microsoft/vscode/wiki/Semantic-Highlighting-Overview#as-a-theme-author-do-i-need-to-change-my-theme-to-make-it-work-with-semantic-highlighting) about how to change those colors.
-You can also check all the semantic token types and semantic token modifiers used by the language server on this [page](https://github.com/SPGoding/datapack-language-server/wiki/Semantic-Tokens).
+色の変更方法については、VSCodeの [ドキュメント](https://github.com/microsoft/vscode/wiki/Semantic-Highlighting-Overview#as-a-theme-author-do-i-need-to-change-my-theme-to-make-it-work-with-semantic-highlighting) を参照してください。
+言語サーバーで使用されているセマンティックトークンの種類/修飾子はこの[ページ](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Tokens)で確認できます。
 
-### Q: Can I disable your semantic coloring?
+### Q: セマンティックカラーリングをオフにできますか？
 
-Yes, by turning either `editor.semanticHighlighting.enabled` or `datapack.features.semanticColoring` off in your settings.
+もちろん！ `editor.semanticHighlighting.enabled` か `datapack.features.semanticColoring` を設定からオフにしましょう。
 
 # History
 
-| Version                                                                                | Description                    |
-| -------------------------------------------------------------------------------------- | ------------------------------ |
-| [1.13.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.13.0)    | Implemented semantic coloring. |
-| [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0) | Added semantic coloring.       |
+| Version                                                                                | 説明                             |
+| -------------------------------------------------------------------------------------- | -------------------------------- |
+| [1.13.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.13.0)    | セマンティックカラーリングを実装 |
+| [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0) | セマンティックカラーリングを追加 |

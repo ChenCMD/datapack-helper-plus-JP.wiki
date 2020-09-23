@@ -1,15 +1,15 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-Whether to use boolean literals to represent boolean-like NBT bytes or not.
+boolean型の`0b/1b`を`false/true`で表すかどうか。
 
-- (`false`): always use numbers to represent byte values.
-- (`true`): use `true` and `false` to represent `1b` and `0b` in boolean-like byte values, respectively.
+- (`false`): byte値を表す際は常に数字を使用する。
+- (`true`): boolean型のようなbyte値においては、`1b`と`0b`をそれぞれ`true`と`false`として表します。
 
-# Examples
+# 例
 
 ## Default
 
@@ -19,13 +19,13 @@ Whether to use boolean literals to represent boolean-like NBT bytes or not.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}
 summon minecraft:cat ~ ~ ~ {CollarColor: 1b}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: true}
 summon minecraft:cat ~ ~ ~ {CollarColor: true}
@@ -39,19 +39,19 @@ summon minecraft:cat ~ ~ ~ {CollarColor: true}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: true}
 summon minecraft:cat ~ ~ ~ {CollarColor: 1b}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}
 summon minecraft:cat ~ ~ ~ {CollarColor: true}
 ```
 
-## Disabled
+## 無効化
 
 ```json
 {
@@ -59,7 +59,7 @@ summon minecraft:cat ~ ~ ~ {CollarColor: true}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}
 summon minecraft:armor_stand ~ ~ ~ {Invisible: true}
@@ -69,4 +69,4 @@ summon minecraft:cat ~ ~ ~ {CollarColor: true}
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

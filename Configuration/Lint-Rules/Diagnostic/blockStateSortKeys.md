@@ -1,16 +1,16 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、診断機能によって使用される診断ルールです。
 
-🔧 **Fixable**: violations of this rule can be fixed by Code Actions.
+🔧 **Fixable**: このルール違反はコードアクションによって修正可能です。
 
-Enforce the values in a block state to be sorted by the keys.
+block stateの値がkeyでソートされるようにします。
 
-- (`"alphabetically"`): sorted alphabetically, case-insensitively.
+- (`"alphabetically"`): 大文字小文字を区別せずにソートします。
 
-# Examples
+# 例
 
-## Default
+## デフォルト
 
 ```json
 {
@@ -18,13 +18,13 @@ Enforce the values in a block state to be sorted by the keys.
 }
 ```
 
-### 👍 Good
+### 👍 いい例
 ```mcfunction
 setblock ~ ~ ~ minecraft:stone_button[face=ceiling,powered=true]
 setblock ~ ~ ~ minecraft:stone_button[powered=true,face=ceiling]
 ```
 
-## Alphabetically
+## アルファベット順
 
 ```json
 {
@@ -32,16 +32,16 @@ setblock ~ ~ ~ minecraft:stone_button[powered=true,face=ceiling]
 }
 ```
 
-### 👍 Good
+### 👍 いい例
 ```mcfunction
 setblock ~ ~ ~ minecraft:stone_button[face=ceiling,powered=true]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 setblock ~ ~ ~ minecraft:stone_button[powered=true,face=ceiling]
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。

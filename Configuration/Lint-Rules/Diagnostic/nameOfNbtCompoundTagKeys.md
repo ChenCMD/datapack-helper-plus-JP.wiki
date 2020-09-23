@@ -1,8 +1,8 @@
-# Rule Details
+# ルールの詳細
 
-⚠️ **Diagnostic**: this is a diagnostic rule used by the diagnostic feature.
+⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-Enforce a consistent NBT compound key naming convention.
+NBT compound keyに一貫した命名規則を適用します。
 
 - (`"camelCase"`)
 - (`"PascalCase"`)
@@ -10,7 +10,7 @@ Enforce a consistent NBT compound key naming convention.
 - (`"SCREAMING_SNAKE_CASE"`)
 - (`"kebab-case"`)
 
-# Examples
+# 例
 
 ## Default
 
@@ -20,7 +20,7 @@ Enforce a consistent NBT compound key naming convention.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 give @s minecraft:stone{fooByte: 1b}
 give @s minecraft:stone{FooByte: 1b}
@@ -37,12 +37,12 @@ give @s minecraft:stone{foo-byte: 1b}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 give @s minecraft:stone{fooByte: 1b}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 give @s minecraft:stone{FooByte: 1b}
 give @s minecraft:stone{foo_byte: 1b}
@@ -52,4 +52,4 @@ give @s minecraft:stone{foo-byte: 1b}
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。
