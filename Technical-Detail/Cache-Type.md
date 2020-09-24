@@ -71,5 +71,5 @@
 | Version                                                                                | Description                                                                                                                        |
 | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
 | ?                                                                                      | ?                                                                                                                                  |
-| [3.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-3.0.0) | Make all cache types singular.<br>Added cache categories for `dimension`, `dimension_type`, and `worldgen/*`.                      |
-| [3.0.1](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-3.0.0) | Added cache categories for `structure` and `worldgen/noise_settings`.<br>Refactor the ClientCache file to make easier to maintain. |
+| [3.0.0](Release-Notes-3.0.0) | Make all cache types singular.<br>Added cache categories for `dimension`, `dimension_type`, and `worldgen/*`.                      |
+| [3.0.1](Release-Notes-3.0.0) | Added cache categories for `structure` and `worldgen/noise_settings`.<br>Refactor the ClientCache file to make easier to maintain. |

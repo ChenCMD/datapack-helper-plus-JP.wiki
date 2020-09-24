@@ -53,7 +53,7 @@ We dropped support for VS Code older than [1.44.0](https://code.visualstudio.com
 
 All setting IDs of the language server were simplified from `datapackLanguageServer.xxx` to `datapack.xxx`.
 
-Many linting settings were deleted, renamed, changed, or splitted. We now have a [wiki](https://github.com/SPGoding/datapack-language-server/wiki/Lint-Rules) introducing all these lint rules with examples.
+Many linting settings were deleted, renamed, changed, or splitted. We now have a [wiki](Lint-Rules) introducing all these lint rules with examples.
 
 Here are all the changes of linting settings between 1.13.8 and 2.0.0:
 
@@ -91,7 +91,7 @@ Here are all the changes of linting settings between 1.13.8 and 2.0.0:
 | `lint.snbtSortKeys`                           | Renamed & Changed Format  | `lint.nbtCompoundSortKeys`      |
 | `lint.snbtUseBooleans`                        | Renamed & Changed Format  | `lint.nbtBoolean`               |
 
-You can see the [wiki](https://github.com/SPGoding/datapack-language-server/wiki/Lint-Rules) to see the formats and examples of all linting rules.
+You can see the [wiki](Lint-Rules) to see the formats and examples of all linting rules.
 
 # ✨ Features
 
@@ -191,7 +191,7 @@ Thank [Yurihaia](https://github.com/Yurihaia) for making such an awesome reposit
 
 > Wiki: https://github.com/SPGoding/datapack-language-server/wiki/Code-Actions
 
-The language server can now provide some code actions to help fix problems in your commands! 
+The language server can now provide some code actions to help fix problems in your commands!
 Well, if there are any, obviously.
 
 ![code-action](https://raw.githubusercontent.com/SPGoding/vscode-datapack-helper-plus/master/img/code-action.gif)
@@ -200,13 +200,13 @@ Well, if there are any, obviously.
 
 | Key                             | Name                                          | Ex. Before                   | Ex. After                                                                                                                                      |
 | ------------------------------- | --------------------------------------------- | ---------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| `block-state-sort-keys`         | Sort block state                              | -                            | To the order specified in [`datapack.lint.blockStateSortKeys`](https://github.com/SPGoding/datapack-language-server/wiki/blockStateSortKeys)   |
+| `block-state-sort-keys`         | Sort block state                              | -                            | To the order specified in [`datapack.lint.blockStateSortKeys`](blockStateSortKeys)   |
 | `id-attribute-datafix`          | Update this attribute name to 1.16            | `"generic.maxHealth"`        | `"generic.max_health"`                                                                                                                         |
 | `id-complete-default-namespace` | Complete default namespace                    | `foo`                        | `minecraft:foo`                                                                                                                                |
 | `id-omit-default-namespace`     | Omit default namespace                        | `minecraft:foo`              | `foo`                                                                                                                                          |
-| `nbt-compound-sort-keys`        | Sort NBT compound tag                         | -                            | To the order specified in [`datapack.lint.nbtCompoundSortKeys`](https://github.com/SPGoding/datapack-language-server/wiki/nbtCompoundSortKeys) |
+| `nbt-compound-sort-keys`        | Sort NBT compound tag                         | -                            | To the order specified in [`datapack.lint.nbtCompoundSortKeys`](nbtCompoundSortKeys) |
 | `nbt-uuid-datafix`              | Update this UUID to 1.16                      | `{UUIDMost:1L,UUIDLeast:2L}` | `{UUID:[I;0,1,0,2]}`                                                                                                                           |
-| `selector-sort-keys`            | Sort selector argument                        | -                            | To the order specified in [`datapack.lint.selectorSortKeys`](https://github.com/SPGoding/datapack-language-server/wiki/selectorSortKeys)       |
+| `selector-sort-keys`            | Sort selector argument                        | -                            | To the order specified in [`datapack.lint.selectorSortKeys`](selectorSortKeys)       |
 | `string-double-quote`           | Quote this string with double quotation marks | `'foo'`                      | `"foo"`                                                                                                                                        |
 | `string-single-quote`           | Quote this string with single quotation marks | `"foo"`                      | `'foo'`                                                                                                                                        |
 | `string-unquote`                | Unquote this string                           | `"foo"`                      | `foo`                                                                                                                                          |
@@ -246,7 +246,7 @@ The download source of the completion data.
 #### Available options
 
 - `"GitHub"`: (Default) Download those data from `raw.githubusercontent.com`.
-- `"码云"`: Download those data from `gitee.com`. You can choose this if `raw.githubusercontent.com` is blocked 
+- `"码云"`: Download those data from `gitee.com`. You can choose this if `raw.githubusercontent.com` is blocked
   in your country/region.
 
 ### `dependsOnVanilla`
@@ -261,9 +261,9 @@ completions for the corresponding data of the vanilla datapack will be provided.
 
 ### `exclude`
 
-Files that should be excluded from validation. Each string in this array will be interpreted as a 
-[glob pattern](https://en.wikipedia.org/wiki/Glob_(programming)) to test the 
-[relative file paths](https://en.wikipedia.org/wiki/Path_(computing)#Absolute_and_relative_paths) 
+Files that should be excluded from validation. Each string in this array will be interpreted as a
+[glob pattern](https://en.wikipedia.org/wiki/Glob_(programming)) to test the
+[relative file paths](https://en.wikipedia.org/wiki/Path_(computing)#Absolute_and_relative_paths)
 from the root of the datapack.
 
 #### Example
@@ -276,15 +276,15 @@ from the root of the datapack.
 }
 ```
 
-This will make the language server not validate any `mcfunction` files under the 
+This will make the language server not validate any `mcfunction` files under the
 `data/spgoding/functions/generated/` directory.
 
 ### `include`
 
-Files that should be included from validation. Each string in this array will be interpreted as a 
-[glob pattern](https://en.wikipedia.org/wiki/Glob_(programming)) to test the 
-[relative file paths](https://en.wikipedia.org/wiki/Path_(computing)#Absolute_and_relative_paths) 
-from the root of the datapack.  
+Files that should be included from validation. Each string in this array will be interpreted as a
+[glob pattern](https://en.wikipedia.org/wiki/Glob_(programming)) to test the
+[relative file paths](https://en.wikipedia.org/wiki/Path_(computing)#Absolute_and_relative_paths)
+from the root of the datapack.
 
 This option takes priority over `exclude`.
 
@@ -301,15 +301,15 @@ This option takes priority over `exclude`.
 }
 ```
 
-This will make the language server not validate any `mcfunction` files under the 
-`data/spgoding/functions/generated/` directory, except 
+This will make the language server not validate any `mcfunction` files under the
+`data/spgoding/functions/generated/` directory, except
 `data/spgoding/functions/generated/special.mcfunction`.
 
 ## New `#alias` comment
 
 > Wiki: https://github.com/SPGoding/datapack-language-server/wiki/Alias-Comment
 
-`#alias` comments are a way to define a string that will be shown in the completion list which will 
+`#alias` comments are a way to define a string that will be shown in the completion list which will
 insert a different value when selected.
 
 Syntax: `#alias <parser: string> <alias: string> <value: string>`
@@ -320,15 +320,15 @@ Syntax: `#alias <parser: string> <alias: string> <value: string>`
 
 > Wiki: https://github.com/SPGoding/datapack-language-server/wiki/Define-Comment
 
-Apart from the exsiting `#define` types, a new type `score_holder` was added. 
+Apart from the exsiting `#define` types, a new type `score_holder` was added.
 
-`score_holder` is similar to `entity`, but it will only be suggested for entity arguments that are score holders.   
+`score_holder` is similar to `entity`, but it will only be suggested for entity arguments that are score holders.
 
 ![define-score_holder](https://i.imgur.com/fDDVi6c.gif)
 
 ## Support `/attribute` command
 
-The [`/attribute`](http://minecraft.gamepedia.com/Commands/attribute) command added in 
+The [`/attribute`](http://minecraft.gamepedia.com/Commands/attribute) command added in
 [_Minecraft: Java Edition_ 20w17a](https://minecraft.gamepedia.com/Java_Edition_20w17a) was supported.
 
 # 🐛 Bugfixes

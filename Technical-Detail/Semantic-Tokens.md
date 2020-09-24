@@ -1,55 +1,49 @@
-# Semantic Token Types
+### セマンティックトークンタイプ
+* `annotation`
+* `boolean`
+* `comment`
+* `entity`
+* `keyword`
+* `literal`
+* `namespacedID`
+* `number`
+* `operator`
+* `property`
+* `string`
+* `type`
+* `variable`
+* `vector`
 
-- `annotation`
-- `boolean`
-- `comment`
-- `entity`
-- `keyword`
-- `literal`
-- `identity`
-- `number`
-- `operator`
-- `property`
-- `string`
-- `type`
-- `variable`
-- `vector`
+### セマンティックトークン修飾子
+* `declaration`
+* `deprecated`
+* `documentation`
+* `firstArgument`
 
-# Semantic Token Modifiers
+## 推奨されるデフォルトスタイル
+| Semantic Token Selector | TextMate Scope                         | 備考                                                                                          |
+| ----------------------- | -------------------------------------- | --------------------------------------------------------------------------------------------- |
+| `annotation`            | `markup.heading.annotation.mcfunction` | docコメントのアノテーション                                                                   |
+| `boolean`               | `constant.language.boolean.mcfunction` | boolean値                                                                                     |
+| `comment`               | N/A                                    |                                                                                               |
+| `entity`                | `support.class.entity.mcfunction`      | entityもしくはscore保持者                                                                     |
+| `keyword`               | N/A                                    | 数値範囲を指定する`..`とtimeの単位                                                            |
+| `literal`               | `keyword.other.mcfunction`             | リテラル引数                                                                                  |
+| `literal.firstArgument` | `keyword.control.mcfunction`           | 最初のリテラル引数                                                                            |
+| `namespacedID`          | `entity.name.function`                 | 名前空間ID                                                                                    |
+| `number`                | N/A                                    |                                                                                               |
+| `operator`              | N/A                                    | `matches`, `=`, `/=`など                                                                      |
+| `property`              | N/A                                    | エンティティセレクタ引数キー, ブロックプロパティキー, NBT複合タグキー, およびNBTパスキー      |
+| `string`                | N/A                                    |                                                                                               |
+| `type`                  | N/A                                    | アイテムのslots, スコアボードのslots, スコアボードのcriteria                                  |
+| `variable`              | N/A                                    | Objectives, teams, tags                                                                       |
+| `vector`                | `constant.numeric.vector.mcfunction`   | 座標                                                                                          |
 
-- `declaration`
-- `deprecated`
-- `documentation`
-- `firstArgument`
-- `inString`
-
-# Recommended Default Style
-
-For language `mcfunction`:
-
-| Semantic Token Selector | TextMate Scope                         | Note                                         |
-| ----------------------- | -------------------------------------- | -------------------------------------------- |
-| `annotation`            | `markup.heading.annotation.mcfunction` | A doc comment annotation                     |
-| `boolean`               | `constant.language.boolean.mcfunction` | A boolean value                              |
-| `comment`               | N/A                                    | -                                            |
-| `entity`                | `support.class.entity.mcfunction`      | An entity or a score holder                  |
-| `keyword`               | N/A                                    | `..` in number ranges and time units         |
-| `literal`               | `keyword.other.mcfunction`             | A literal argument                           |
-| `literal.firstArgument` | `keyword.control.mcfunction`           | The first literal argument in each command   |
-| `identity`              | `entity.name.function`                 | An namespaced ID                             |
-| `number`                | N/A                                    | -                                            |
-| `operator`              | N/A                                    | `matches`, `=`, `/=`, etc.                   |
-| `property`              | N/A                                    | Map keys                                     |
-| `string`                | N/A                                    | -                                            |
-| `type`                  | N/A                                    | Item/scoreboard slots and objective criteria |
-| `variable`              | N/A                                    | Objectives, teams, and tags                  |
-| `vector`                | `constant.numeric.vector.mcfunction`   | A vector                                     |
-
-* `N/A` means that this token is a standard token and is implemented in a language client by default.
+* `N/A`は、このトークンが言語サーバープロトコルに組み込まれたトークンであり、すでにデフォルトのスタイルを持っているはずであることを意味します。
 
 # History
 
-| Version                                                                                | Description                                       |
+| バージョン                                                                             | 説明                                              |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| [1.13.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.13.0)    | Firstly introduced semantic tokens and modifiers. |
-| [2.2.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.2.0) | Added `inString` semantic modifier.               |
+| [1.13.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.13.0)    | セマンティックトークンと修飾子を実装              |
+| [2.2.0](Release-Notes-2.2.0) | `inString`セマンティック修飾子を追加              |

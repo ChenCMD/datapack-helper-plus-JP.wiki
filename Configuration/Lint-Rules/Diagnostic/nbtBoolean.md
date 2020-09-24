@@ -69,4 +69,4 @@ summon minecraft:cat ~ ~ ~ {CollarColor: true}
 
 # History
 
-このルールはDHP [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0)で実装されました。
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

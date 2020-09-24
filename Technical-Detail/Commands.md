@@ -63,5 +63,5 @@ This command does not have any arguments.
 | Version                                                                                | Description                                               |
 | -------------------------------------------------------------------------------------- | --------------------------------------------------------- |
 | [1.13.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.13.0)    | Added `datapack.regenerateCache`.                     |
-| [2.1.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.1.0) | Added `datapack.fixFile` and `datapack.fixWorkspace`. |
-| [3.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-3.0.0) | Added `datapack.createFile`.                          |
+| [2.1.0](Release-Notes-2.1.0) | Added `datapack.fixFile` and `datapack.fixWorkspace`. |
+| [3.0.0](Release-Notes-3.0.0) | Added `datapack.createFile`.                          |

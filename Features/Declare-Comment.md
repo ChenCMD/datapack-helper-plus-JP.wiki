@@ -48,4 +48,4 @@
 | バージョン                                                                             | 説明                                                                                                                            |
 | -------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | [1.1.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.1.0)      | `#define`コメントの追加.                                                                                                        |
-| [3.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-3.0.0) | `#define` から `#declare`に名称を変更<br>`#declare`のエイリアスとして`#define`を追加.<br>全てのリソースタイプを宣言できるように |
+| [3.0.0](Release-Notes-3.0.0) | `#define` から `#declare`に名称を変更<br>`#declare`のエイリアスとして`#define`を追加.<br>全てのリソースタイプを宣言できるように |

@@ -66,4 +66,4 @@ data get entity @s Invisible
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+This rule was introduced in DHP [2.0.0](Release-Notes-2.0.0).

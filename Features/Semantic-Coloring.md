@@ -89,7 +89,7 @@ trueにしないとエディターはこれらの色をレンダリングしま�
 もちろん！ 実際のところ、言語サーバーが提供している色は抽象的です。VSCodeのテーマのセマンティックトークンに基づいた色を使用しています。
 
 色の変更方法については、VSCodeの [ドキュメント](https://github.com/microsoft/vscode/wiki/Semantic-Highlighting-Overview#as-a-theme-author-do-i-need-to-change-my-theme-to-make-it-work-with-semantic-highlighting) を参照してください。
-言語サーバーで使用されているセマンティックトークンの種類/修飾子はこの[ページ](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Tokens)で確認できます。
+言語サーバーで使用されているセマンティックトークンの種類/修飾子はこの[ページ](Semantic-Tokens)で確認できます。
 
 ### Q: セマンティックカラーリングをオフにできますか？
 
@@ -100,4 +100,4 @@ trueにしないとエディターはこれらの色をレンダリングしま�
 | Version                                                                                | 説明                             |
 | -------------------------------------------------------------------------------------- | -------------------------------- |
 | [1.13.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.13.0)    | セマンティックカラーリングを実装 |
-| [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0) | セマンティックカラーリングを追加 |
+| [2.0.0](Release-Notes-2.0.0) | セマンティックカラーリングを追加 |

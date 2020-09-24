@@ -27,4 +27,4 @@
 
 # History
 
-This rule was introduced in DHP [2.0.1](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+This rule was introduced in DHP [2.0.1](Release-Notes-2.0.0).

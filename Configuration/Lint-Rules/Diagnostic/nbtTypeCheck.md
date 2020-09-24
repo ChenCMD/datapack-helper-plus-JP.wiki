@@ -74,6 +74,5 @@ execute if entity @e[type=minecraft:armor_stand,nbt={Invisible: 1}]
 
 | Version                                                                                | Description                   |
 | -------------------------------------------------------------------------------------- | ----------------------------- |
-| [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0) | Firstly introduced this rule. |
-| [2.0.1](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.1) | Change the default setting to `loosely` from `strictly`. |
-
+| [2.0.0](Release-Notes-2.0.0) | Firstly introduced this rule. |
+| [2.0.1](Release-Notes-2.0.1) | Change the default setting to `loosely` from `strictly`. |

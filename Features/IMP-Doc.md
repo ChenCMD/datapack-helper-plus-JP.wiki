@@ -1,78 +1,77 @@
-IMP-Doc is a special type of comment that can increase the readability of your mcfunctions and make it easier for you
-to write data packs.
+IMP-Docは特殊なタイプのコメントで、mcfunctionの可読性を高め、データパックの記述を用意にします。
 
-- [Basic](#basic)
-- [DHP's Implementation](#dhps-implementation)
+- [基礎](#基礎)
+- [DHPの実装](#DHPの実装)
     - [Annotations](#annotations)
-    - [IMP-Doc for Commands](#imp-doc-for-commands)
-- [Further Reading](#further-reading)
-- [References](#references)
+    - [コマンドのためのIMP-Doc](#コマンドのためのIMP-Doc)
+- [参考文献](#[参考文献)
+- [参照](#参照)
 - [History](#history)
 
-# Basic
+# 基礎
 
-The IMP-Doc support provided by DHP is based on the [Interoperable Module Protocol Documentation Format](https://github.com/Arcensoth/imp-spec/blob/master/docs/imp_doc.md)
-proposed by [Arcensoth](https://github.com/Arcensoth), please take a look at the specification first. We will then
-cover the things that you should know when using IMP-Doc in DHP.
+DHPが提供するIMP-Docサポートは、 [Interoperable Module Protocol Documentation Format](https://github.com/Arcensoth/imp-spec/blob/master/docs/imp_doc.md)を基づいています。
+この機能は[Arcensoth](https://github.com/Arcensoth)氏よって提案されました。まずは仕様を確認してください。
 
-# DHP's Implementation
+次に、DHPでIMP-Docを使用する際に知っておくべきことを説明します
 
-You can use MarkDown syntax in descriptions within IMP-Doc.
+# DHPの実装
 
-## Annotations
+IMP-Docの説明の中で、MarkDownシンタックスを使用することが可能です。
 
-Most of the annotations in IMP-Doc haven't gotten a special meaning in DHP yet. We will provide support for them 
-gradually.
+## Annotation
 
-Exceptions are `@api`, `@public`, and `@within`. They are used to change the visibility of resources in DHP; see
-[Access Modifiers](Access-Modifiers) for more information.
+IMP-Doc内のほとんどのAnnotationは、DHPではまだ特別な意味を持ってません。徐々にこれらのサポートを提供していく予定です。
 
-Certain annotations proposed by IMP-Doc require some parameters, e.g. the
-`@input score <name> <objective> [description]` annotation that can lists all the score inputs of the function.
-In DHP's implementation, you can break at any spaces that separate different parameters of an annotation and 
-turn into a new line with indentation (>= 2 spaces). For example, all the following comments are legal and 
-have the same meaning in DHP:
+既に特別な意味を持つのは、`@api`, `@public`, `@within`です。DHP内のリソースの可視性を変更するために使用されます。詳細は、[Access Modifier](Access-Modifier)を参照してください。
+
+IMP-Docによって提案されるAnottationのいくつかにはパラメーターが必要です。
+例えばfunctionの全てのスコア入力をリスト化する`@input score <name> <objective> [description]`
+DHPの実装では、Annotationの異なるパラメーターを分離するには、任意の数のスペースが必要です。
+そしてインデント(2つ以上のスペース)によって新しい行に変えます。
+
+たとえば、次のコメントはすべて問題なく動作し、DHPにおいてはどれも同じ意味となります。
 
 ```mcfunction
 #> example:foo
-# @input score $bar mypack.baz Description for the first score.
-# @input score $bar mypack.qux Description for the second score.
+# @input score $bar mypack.baz 1つ目のスコアの説明文
+# @input score $bar mypack.qux 2つ目のスコアの説明文
 
 #> example:foo
 # @input
-#   score $bar mypack.baz Description for the first score.
-#   score $bar mypack.qux Description for the second score.
+#   score $bar mypack.baz 1つ目のスコアの説明文
+#   score $bar mypack.qux 2つ目のスコアの説明文
 
 #> example:foo
 # @input
 #   score $bar mypack.baz
-#       Description for the first score.
+#       1つ目のスコアの説明文
 #   score $bar mypack.qux
-#       Description for the second score.
+#       2つ目のスコアの説明文
 
 #> example:foo
 # @input score $bar
 #   mypack.baz
-#       Description for the first score.
+#       1つ目のスコアの説明文
 #   mypack.qux
-#       Description for the second score.
+#       2つ目のスコアの説明文
 
 #> example:foo
 # @input
 #   score
 #       $bar
 #           mypack.baz
-#               Description for the first score.
+#               1つ目のスコアの説明文
 #           mypack.qux
-#               Description for the second score.
+#               2つ目のスコアの説明文
 ```
 
-## IMP-Doc for Commands
+## コマンドのためのIMP-Doc
 
-Apart from writing IMP-Doc in the first line of a mcfunction to describe the whole file, you can also write
-IMP-Doc in front of certain commands to describe the resources defined/declared by them. The key difference
-is that you do not write the function ID after the `#>` characters in the first line of the comment. Here are
-some examples:
+ファイル全体を記述するために、mcfunctionの最初の行にIMP-Docを書くだけでなく、
+特定のコマンドの前にIMP-Docを置き、そのコマンドで定義/宣言されたリソースを記述する必要があります。
+重要な違いはコメントの最初の行の`#>`文字の後にfunction IDを記述しないことです。
+例として:
 
 ```mcfunction
 #>
@@ -86,17 +85,18 @@ bossbar add spgoding:foo ""
 #declare tag qux
 ```
 
-For a complete list of commands/comments that can define/declare resources, see [Declare Comment](Declare-Comment).
+リソースを定義/宣言できるコマンド/コメントの一覧については、[`#declare`コメント] (`#declare`コメント) を参照してください。
 
-You can add an indentation (>= 2 spaces) before the commands after the IMP-Doc to make a single doc comment affect
-multiple definitions/declarations at the same time. e.g.
+IMP-Docの後のコマンドの前にインデント(2つ以上のスペース)を追加することで、単一のDocコメントを同時に複数の定義/宣言します。
+
+例として:
 
 ```mcfunction
 #> A set of teams with colors.
     team add example.red
     team add example.blue
 
-#> 
+#>
 # Score holders for xxx calculation.
 # @within spgoding:calc/**
     #declare score_holder a
@@ -104,17 +104,18 @@ multiple definitions/declarations at the same time. e.g.
     #declare score_holder c
 ```
 
-# Further Reading
+# 参考文献
 
-See [Access Modifiers](Access-Modifiers) to learn about how to use access modifier annotations to limit the 
+See [Access Modifiers](Access-Modifiers) to learn about how to use access modifier annotations to limit the
 visual scope of resources.
+アクセス修飾子の注釈を使用してリソースの視覚的な範囲を制限する方法については、[アクセス修飾子](アクセス修飾子) を参照してください。
 
-# References
+#参照
 
 - [IMP Documentation Format (IMP-Doc)](https://github.com/Arcensoth/imp-spec/blob/master/docs/imp_doc.md)
 
 # History
 
-| Version                                                                                | Description       |
+| Version                                                                                | 説明              |
 | -------------------------------------------------------------------------------------- | ----------------- |
-| [3.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-3.0.0) | First introduced. |
+| [3.0.0](Release-Notes-3.0.0) | 最初の導入        |

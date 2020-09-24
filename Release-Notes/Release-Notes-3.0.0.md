@@ -101,18 +101,18 @@ make the language server a dependency of their project.
 > Wiki: https://github.com/SPGoding/datapack-language-server/wiki/Language-Server-Details
 
 - Both the `storagePath` and `globalStoragePath` initialization options are no longer required.
-- Added a new optional `localeCode` option which defaults to `en`. It should be a locale code that the server could 
+- Added a new optional `localeCode` option which defaults to `en`. It should be a locale code that the server could
   use when `datapack.env.language` is set to `Default` in the config.
-- Added a new optional `customCapabilities` option to indicate which `spgoding/datapack/*` messages are supported by 
+- Added a new optional `customCapabilities` option to indicate which `spgoding/datapack/*` messages are supported by
   the client.
 
 ### Plugin System
 
-> Wiki: https://github.com/SPGoding/datapack-language-server/wiki/Plugins
+> Wiki: Plugins
 
-The language server now has support for its own plugins. The language features for commands and IMP-Doc are now 
-provided by [built-in plugins](https://github.com/SPGoding/datapack-language-server/tree/master/plugins). Note 
-that these built-in plugins are using a lot of non-APIs which cannot be accessed by external plugins. We will 
+The language server now has support for its own plugins. The language features for commands and IMP-Doc are now
+provided by [built-in plugins](https://github.com/SPGoding/datapack-language-server/tree/master/plugins). Note
+that these built-in plugins are using a lot of non-APIs which cannot be accessed by external plugins. We will
 expose those part of functions slowly.
 
 We are planning to collaborate with [MulverineX](https://github.com/MulverineX) to bring [Trident Language](https://github.com/Energyxxer/Trident-Language)
@@ -120,10 +120,10 @@ support to the language server by using the new plugin system. There _is_ a real
 
 ## JSON Support
 
-The language server can now provide language features for data pack JSON files, including advancements, dimensions, 
+The language server can now provide language features for data pack JSON files, including advancements, dimensions,
 dimension types, functions, loot tables, predicates, recipes, all kinds of tags, and all kinds of worldgen files.
 
-The legacy [Datapack Helper Plus (JSON)](https://marketplace.visualstudio.com/items?itemName=SPGoding.datapack-json) 
+The legacy [Datapack Helper Plus (JSON)](https://marketplace.visualstudio.com/items?itemName=SPGoding.datapack-json)
 VS Code extension has been abandoned. Please uninstall it if you were using it.
 
 By using the language server's JSON support, you can enjoy completions **within** string values, which is a huge plus
@@ -131,7 +131,7 @@ to your quality of life.
 
 ![image](https://user-images.githubusercontent.com/15277496/90090798-8d577b00-dcea-11ea-9ab6-c7ae2669498a.png)
 
-You can now also use almost all of the features that you can use in `mcfunction` files in JSONs, e.g. finding referenes, 
+You can now also use almost all of the features that you can use in `mcfunction` files in JSONs, e.g. finding referenes,
 semantic coloring, etc.
 
 The JSON support is a quite complicated feature, and there might be a lot of issues. Please report _any_ of them
@@ -200,7 +200,7 @@ cover the things that you should know when using IMP-Doc in DHP.
 
 #### Annotations
 
-Most of the annotations in IMP-Doc haven't gotten a special meaning in DHP yet. We will provide support for them 
+Most of the annotations in IMP-Doc haven't gotten a special meaning in DHP yet. We will provide support for them
 gradually.
 
 Exceptions are `@api`, `@public`, and `@within`. They are used to change the visibility of resources in DHP; see
@@ -208,8 +208,8 @@ Exceptions are `@api`, `@public`, and `@within`. They are used to change the vis
 
 Certain annotations proposed by IMP-Doc require some parameters, e.g. the
 `@input score <name> <objective> [description]` annotation that can lists all the score inputs of the function.
-In DHP's implementation, you can break at any spaces that separate different parameters of an annotation and 
-turn into a new line with indentation (>= 2 spaces). For example, all the following comments are legal and 
+In DHP's implementation, you can break at any spaces that separate different parameters of an annotation and
+turn into a new line with indentation (>= 2 spaces). For example, all the following comments are legal and
 have the same meaning in DHP:
 
 ```mcfunction
@@ -275,7 +275,7 @@ multiple definitions/declarations at the same time. e.g.
     team add example.red
     team add example.blue
 
-#> 
+#>
 # Score holders for xxx calculation.
 # @within spgoding:calc/**
     #declare score_holder a
@@ -285,7 +285,7 @@ multiple definitions/declarations at the same time. e.g.
 
 ### Further Reading
 
-See [Access Modifiers](Access-Modifiers) to learn about how to use access modifier annotations to limit the 
+See [Access Modifiers](Access-Modifiers) to learn about how to use access modifier annotations to limit the
 visual scope of resources.
 
 ### References
@@ -307,7 +307,7 @@ Restrict the visibility of this resource to certain files that match the namespa
 
 ##### File Type
 
-You can see a full list of file types in [this page](Cache-Type#file-types). Only the specified type of files that 
+You can see a full list of file types in [this page](Cache-Type#file-types). Only the specified type of files that
 match the namespaced ID pattern can access to the resource.
 
 Specifying `*` or not specifying file type at all results in allowing any types of files that match the pattern to
@@ -331,7 +331,7 @@ Some examples of the namespaced ID pattern:
 - `spgoding:**`: Matches any files that is under the `spgoding` namespace.
 - `**`: Matches everything.
 
-#### Examples
+#### 例
 
 ```mcfunction
 #> spgoding:foo
@@ -348,7 +348,7 @@ Some examples of the namespaced ID pattern:
 
 #> spgoding:foo
 # This function can be accessed from both functions and function tags under the `example` namespace.
-# @within 
+# @within
 #   function example:**
 #   tag/function example:**
 ```
@@ -361,7 +361,7 @@ Restrict the visibility of this resource to the current file.
 
 - `@private`
 
-#### Examples
+#### 例
 
 ```mcfunction
 #>
@@ -383,7 +383,7 @@ namespace (`minecraft`).
 
 - `@internal`
 
-#### Examples
+#### 例
 
 ```mcfunction
 #> spgoding:foo
@@ -406,7 +406,7 @@ No restrictions to the visibility of this resource.
 - `@public`
 - `@api`
 
-#### Examples
+#### 例
 
 ```mcfunction
 #> spgoding:foo
@@ -430,7 +430,7 @@ Specify the default access modifier for resources. See also [Access Modifiers](A
 - `"internal"`: Internal.
 - `"private"`: Private.
 - (Object) Simulates a `@within` modifier.
-    - `type`: The type of files that can access this resource. Can be one of the [file types](Cache-Type#file-types) 
+    - `type`: The type of files that can access this resource. Can be one of the [file types](Cache-Type#file-types)
         or `"*"`.
     - `pattern`: A namespaced ID pattern. See [Access Modifiers](Access-Modifiers) for more information.
 - (Array) Simulates a series of `@within` modifiers.
@@ -440,16 +440,16 @@ Specify the default access modifier for resources. See also [Access Modifiers](A
 
 > Wiki: https://github.com/SPGoding/datapack-language-server/wiki/Lint-Rules
 
-You can enable several strict check configs to show diagnostics for undefined resources. 
+You can enable several strict check configs to show diagnostics for undefined resources.
 See [Lint Rules](Lint-Rules) for more information.
 
 ## Nested Data Pack Detection
 
-> Wiki: https://github.com/SPGoding/datapack-language-server/wiki/Env-Options#detectiondepth
+> Wiki: Env-Options#detectiondepth
 
 Added a new config called `datapack.env.detectionDepth` which defaults to `1`. Instead of seeing all workspace roots
 as data packs, the language server now actually detects recursively to see if there is a `pack.mcmeta` file and a
-`data` folder. By changing the value of this config, you can alter the data pack detection depth of the language 
+`data` folder. By changing the value of this config, you can alter the data pack detection depth of the language
 server. Note that higher values require more time to check and might reduce the performance.
 
 By setting a value greater than or equal to `1`, you can open the `.minecraft/saves/<save name>/datapacks` folder
@@ -473,7 +473,7 @@ Added a new quick fix (`id-create-file`) to create non-existent resources in the
 Added a new config called `datapack.lint.nbtArrayLengthCheck` to decide whether to show diagnostics for NBT arrays
 that don't have the required amount of tags in it.
 
-### Examples
+### 例
 
 #### Default
 
@@ -483,7 +483,7 @@ that don't have the required amount of tags in it.
 }
 ```
 
-#### Disabled
+#### 無効化
 
 ```json
 {
@@ -498,7 +498,7 @@ that don't have the required amount of tags in it.
 Added a new config called `datapack.lint.nbtListLengthCheck` to decide whether to show diagnostics for NBT lists
 that don't have the required amount of tags in it.
 
-### Examples
+### 例
 
 #### Default
 
@@ -530,7 +530,7 @@ that don't have the required amount of tags in it.
 
 # ⚡ Performance in 3.0.0
 
-- The initialization process of the language server is now 100% asynchrouns and no longer blocks the requests from 
+- The initialization process of the language server is now 100% asynchrouns and no longer blocks the requests from
 the client, which means you can use all the features right after you launch the server. No more "Loading..." prompts!
 - The initialization time in general has been reduced by approximately 81%\*.
 - The command syntax tree navigation mechanism has been improved from a time complexity of O(n) to O(1), which reduces
@@ -554,7 +554,7 @@ See all known 21 bugs that were fixed in 3.0.0: [query](https://github.com/SPGod
 
 - Changed completion logic from using `insertText` to using `textEdit`.
 - Moved all `./utils/handlers` to `./services`.
-- Wrapped a lot of messy logic into the `DatapackLanguageService` class. 
+- Wrapped a lot of messy logic into the `DatapackLanguageService` class.
 - Changed the implementation of function parser to be based on `plugins.SyntaxComponent`.
 - Changed `LineNode` to `CommandComponent` which implements the `plugins.SyntaxComponent` interface.
 - Migrated the function command parser logic to the `McfunctionPlugin`.

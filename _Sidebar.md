@@ -1,30 +1,30 @@
-* [Home](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Home)
+* [Home](Home)
 * 機能
-    * [アクセス修飾子](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Access-Modifiers) ⚠️
-    * [コードアクション](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Code-Actions)
-    * [IMP-Doc](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/IMP-Doc) ⚠️
-    * [セマンティックカラーリング](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Coloring)
-    * [`#alias`コメント](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Alias-Comment)
-    * [`#delare`コメント](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Declare-Comment)
+    * [アクセス修飾子](Access-Modifiers) ⚠️
+    * [コードアクション](Code-Actions)
+    * [IMP-Doc](IMP-Doc) ⚠️
+    * [セマンティックカラーリング](Semantic-Coloring)
+    * [`#alias`コメント](Alias-Comment)
+    * [`#declare`コメント](Declare-Comment)
 * 設定
-    * [環境オプション](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Env-Options)
-    * [機能設定](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Features-Settings)
-    * [校閲ルール](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Lint-Rules)
+    * [環境オプション](Env-Options)
+    * [機能設定](Features-Settings)
+    * [校閲ルール](Lint-Rules)
 * リリースノート
-    * [3.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-3.0.0) ⚠️
-    * [2.1.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.1.0) ❌
-    * [2.0.1](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.1) ❌
-    * [2.0.0](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Release-Notes-2.0.0) ❌
+    * [3.0.0](Release-Notes-3.0.0) ⚠️
+    * [2.1.0](Release-Notes-2.1.0) ❌
+    * [2.0.1](Release-Notes-2.0.1) ❌
+    * [2.0.0](Release-Notes-2.0.0) ❌
 * 技術的な情報
-    * [言語サーバーの詳細情報](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Language-Server-Details) ❌
-    * [ビルド](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Build) ❌
-    * [コマンド](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Commands) ❌
-    * [翻訳コード](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Locale-Codes) ❌
-    * [プラグイン](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Plugins) ❌
-    * [セマンティックトークン](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Semantic-Tokens) ❌
+    * [言語サーバーの詳細情報](Language-Server-Details) ❌
+    * [ビルド](Build) ❌
+    * [コマンド](Commands) ❌
+    * [翻訳コード](Locale-Codes) ❌
+    * [プラグイン](Plugins) ❌
+    * [セマンティックトークン](Semantic-Tokens)
 * その他
-    * [SPGodingへのコンタクト](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Contact-SPGoding)
-    * [プライバシーポリシー](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Privacy-Policy)
+    * [SPGodingへのコンタクト](Contact-SPGoding)
+    * [プライバシーポリシー](Privacy-Policy)
 - - -
 ⚠️: 未翻訳, 翻訳中
 

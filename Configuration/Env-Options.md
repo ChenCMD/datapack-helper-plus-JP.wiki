@@ -59,7 +59,7 @@ DHPが提供する`mcfunction`ファイルの環境設定はいくつかあり�
 
 リソースの既定の表示設定を指定します。
 
-[アクセス修飾子](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Access-Modifiers)も参照してください。
+[アクセス修飾子](Access-Modifiers)も参照してください。
 
 ### 利用可能なオプション
 
@@ -67,8 +67,8 @@ DHPが提供する`mcfunction`ファイルの環境設定はいくつかあり�
 - `"internal"`: Internal.
 - `"private"`: Private.
 - (Object) `@within`修飾子をシミュレートします。
-    - `type`: このリソースにアクセスできるファイルのタイプ。[ファイルタイプ](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Cache-Type#file-types)のいずれか、もしくは`*`
-    - `pattern`: 名前空間ID 詳しい情報は[Access Modifiers](https://github.com/ChenCMD/datapack-helper-plus-JP-Wiki/wiki/Access-Modifiers)を参照してください。
+    - `type`: このリソースにアクセスできるファイルのタイプ。[ファイルタイプ](Cache-Type#file-types)のいずれか、もしくは`*`
+    - `pattern`: 名前空間ID 詳しい情報は[Access Modifiers](Access-Modifiers)を参照してください。
 - (配列) 一連の `@ within`修飾子をシミュレートします。
      - (Object) 上記のObjectと同じ形式を使用します。
 
@@ -163,6 +163,6 @@ DHPが提供する`mcfunction`ファイルの環境設定はいくつかあり�
 | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
 | [1.1.0](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.1.0)      | `version`, `permissionLevel`を追加。                                                                 |
 | [1.13.5](https://github.com/SPGoding/datapack-language-server/releases/tag/v1.13.5)    | `dataVersion`を追加。                                                                                |
-| [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0) | `dataSource`, `dependsOnVanilla`, `exclude`, `include`を追加。 `version`を`cmdVersion`に名称変更。   |
-| [2.1.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.1.0) | `language`を追加。                                                                                   |
-| [3.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-3.0.0) | `defaultVisibility`, `detectionDepth`を追加。                                                        |
+| [2.0.0](Release-Notes-2.0.0) | `dataSource`, `dependsOnVanilla`, `exclude`, `include`を追加。 `version`を`cmdVersion`に名称変更。   |
+| [2.1.0](Release-Notes-2.1.0) | `language`を追加。                                                                                   |
+| [3.0.0](Release-Notes-3.0.0) | `defaultVisibility`, `detectionDepth`を追加。                                                        |
