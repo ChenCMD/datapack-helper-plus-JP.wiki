@@ -1,14 +1,14 @@
-Access modifiers can limit the use of certain resources in a set of specific files. They should be put as 
-annotations in [IMP-Doc](IMP-Doc) comments.
+アクセス修飾子は、特定のファイルのセットで特定のリソースの使用を制限できます。
+これらは、 [IMP-Doc] (IMP-Doc) コメント内のAnnotationとして配置する必要があります。
 
-**All of these access modifiers will only be used by DHP for providing completions and diagnostics.** If your project
-is large enough and you don't want your completion list to be filled with hundreds of items, you can use this feature.
-These modifiers will _not_ affect any of the in-game behavior. You can actually use "private" resources anywhere.
+**これらのアクセス修飾子はすべて、補完と診断を提供するためにDHPによってのみ使用されます。**
+プロジェクトが大きく、補完リストに何百もの項目が表示されないようにするには、この機能を使用します。
+これらの修飾子は、ゲーム内の動作には影響**しません。** 実際には、どこでも"Private"なリソースを実行できます。
 
 - [`@within`](#within)
   - [Syntax](#syntax)
     - [File Type](#file-type)
-    - [Namespaced ID Pattern](#namespaced-id-pattern)
+    - [名前空間IDパターン](#namespaced-id-pattern)
   - [Examples](#examples)
 - [`@private`](#private)
   - [Syntax](#syntax-1)
@@ -24,100 +24,99 @@ These modifiers will _not_ affect any of the in-game behavior. You can actually 
 
 # `@within`
 
-Restrict the visibility of this resource to certain files that match the namespaced ID pattern.
+このリソースの可視性を、名前空間IDパターンに一致する特定のファイルに制限します。
 
-## Syntax
-- `within <id: namespaced ID pattern>`
-- `within * <id: namespaced ID pattern>`
-- `within <type: file type> <id: namespaced ID pattern>`
+## シンタックス
+- `within <id: 名前空間IDパターン>`
+- `within * <id: 名前空間IDパターン>`
+- `within <type: file type> <id: 名前空間IDパターン>`
 
-### File Type
+### ファイルの種類
 
-You can see a full list of file types in [this page](Cache-Type#file-types). Only the specified type of files that 
-match the namespaced ID pattern can access to the resource.
+ファイルタイプの完全なリストについては、[このページ](Cache-Type#file-types) を参照してください。
 
-Specifying `*` or not specifying file type at all results in allowing any types of files that match the pattern to
-access the resource.
+指定されたタイプのファイルのみリソースにアクセスできるネームスペースIDに一致します。
 
-### Namespaced ID Pattern
+`*`を指定する、またはファイルの種類を指定しない場合は、パターンに一致する全てのファイルのリソースにアクセスします。
 
-A namespaced ID pattern is really similar to a namespaced ID. The difference is that you can use certain wildcards in
-it:
+### 名前空間IDパターン
 
-- `?`: Represents an arbitrary character that matches `[a-z0-9_\-\.]`.
-- `*`: Represents 1 or more characters that matches `[a-z0-9_\-\.]`.
-- `**`: Represents any amount (including 0) of any characters (including `:` and `/`).
+名前空間IDパターンは、名前空間IDに良く似ています。違いは、下記の特定のワイルドカードを使用できることです。
 
-Some examples of the namespaced ID pattern:
+- `?`: 一致する任意の文字を表します。 `[a-z0-9_\-\.]`.
+- `*`: 一致する任意の1つ以上の文字を表します。 `[a-z0-9_\-\.]`.
+- `**`: 一致する任意の数(0を含む)の文字を表します (`:`と`/`を含む).
 
-- `spgoding:foo`: Matches `spgoding:foo`.
-- `spgoding:ba?`: Matches `spgoding:bar` and `spgoding:baz`, but not `spgoding:foo`.
-- `spgoding:*/qux`: Matches `spgoding:foo/qux` and `spgoding:bar/qux`, but not `spgoding:abc` nor `spgoding:qux`.
-- `spgoding:**/foo`: Matches `spgoding:foo`, `spgoding:bar/foo`, and `spgoding:bar/qux/foo`.
-- `spgoding:**`: Matches any files that is under the `spgoding` namespace.
-- `**`: Matches everything.
+名前空間IDパターンのいくつかの例:
 
-## Examples
+- `spgoding:foo`: `spgoding:foo`と一致
+- `spgoding:ba?`: `spgoding:bar`と`spgoding:baz`に一致。ただし`spgoding:foo`とは一致しない。
+- `spgoding:*/qux`: `spgoding:foo/qux`と`spgoding:bar/qux`に一致。ただし`spgoding:abc`または`spgoding:qux`とは一致しない。
+- `spgoding:**/foo`: `spgoding:foo`と`spgoding:bar/foo`と`spgoding:bar/qux/foo`に一致。
+- `spgoding:**`: `spgoding`以下の全てのファイルに一致。
+- `**`: ありとあらゆるものに一致。
+
+## 例
 
 ```mcfunction
 #> spgoding:foo
-# This function can be accessed from any files under the `example` namespace.
+# このfunctionは、`example`名前空間の下の任意のファイルからアクセスできます。
 # @within example:**
 
 #> spgoding:foo
-# This function can be accessed from any files under the `example` namespace.
+# このfunctionは、`example`名前空間の下の任意のファイルからアクセスできます。
 # @within * example:**
 
 #> spgoding:foo
 # This function can only be accessed from functions under the `example` namespace.
+# このfunctionは、`example`名前空間の下の関数からのみアクセスできます。
 # @within function example:**
 
 #> spgoding:foo
-# This function can be accessed from both functions and function tags under the `example` namespace.
-# @within 
+# この関数には、`example`名前空間のfunctionsタグとfunctionタグの両方からアクセスできます。
+# @within
 #   function example:**
 #   tag/function example:**
 ```
 
 # `@private`
 
-Restrict the visibility of this resource to the current file.
+このリソースの可視性を現在のファイルに制限します。
 
 ## Syntax
 
 - `@private`
 
-## Examples
+## 例
 
 ```mcfunction
 #>
-# This objective can be accessed from the current file.
+# このオブジェクトは現在のファイルからのみアクセスが可能です。
 # @private
 scoreboard objectives add foo dummy
 
 #>
-# The effect of @private can actually be implemented with @within:
+# @privateの効果は@withinで実装することも可能です:
 # @within <The ID of the current function file>
 ```
 
 # `@internal`
 
-Restrict the visibility of this resource to the same namespace as the current file and the default
-namespace (`minecraft`).
+このリソースの可視性を、現在のファイルと同じ名前空間と既定の名前空間 (`minecraft`) に制限します。
 
 ## Syntax
 
 - `@internal`
 
-## Examples
+## 例
 
 ```mcfunction
 #> spgoding:foo
-# This function can be accessed from any files under the `spgoding` namespace and the `minecraft` namespace.
+# この関数は、`spgoding`名前空間と`minecraft`名前空間の下にある任意のファイルからアクセスできます。
 # @internal
 
 #> spgoding:foo
-# The effect of @internal can actually be implemented with @within:
+# @internalの効果は@withinで実装することも可能です:
 # @within
 #   spgoding:**
 #   minecraft:**
@@ -125,31 +124,30 @@ namespace (`minecraft`).
 
 # `@public` and `@api`
 
-No restrictions to the visibility of this resource.
+このリソースの可視性に制限はありません。
 
 ## Syntax
 
 - `@public`
 - `@api`
 
-## Examples
+## 例
 
 ```mcfunction
 #> spgoding:foo
-# This function can be accessed from everywhere.
+# このfunctionはどこからでもアクセス可能です
 # @public
 
 #> spgoding:foo
-# The effect of @public can actually be implemented with @within:
+# @publicの効果は@withinで実装することも可能です:
 # @within **
 ```
 
-# Default Visibility Config
+# デフォルトの可視性に制限はありません。
 
-You can change the default visibility for resources in the config. See [`datapack.env.defaultVisibility`](Env-Options#defaultvisibility)
-for more information.
+構成内のリソースのデフォルト表示を変更できます。詳しくは[`datapack.env.defaultVisibility`](Env-Options#defaultvisibility)を参照のこと。
 
-# Strict Check Configs
+# 厳密なチェック構成
 
-You can enable several strict check configs to show diagnostics for undefined resources. 
-See [Lint Rules](Lint-Rules) for more information.
+複数の厳密な検査構成を有効にして、未定義リソースの診断を表示できます。
+詳細については、[Lint Rules](Lint-Rules)を参照のこと。
