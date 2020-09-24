@@ -5,33 +5,33 @@
 
 これらのルールは、一貫性を保つためにfunctionをフォーマットするときに使用されます。
 
-- 🎨 [`blockStateBracketSpacing`](blockStateBracketSpacing)
-- 🎨 [`blockStateCommaSpacing`](blockStateCommaSpacing)
-- 🎨 [`blockStateEqualSpacing`](blockStateEqualSpacing)
-- 🎨 [`blockStateTrailingComma`](blockStateTrailingComma)
-- 🎨 [`eol`](eol)
-- 🎨 [`nbtArrayBracketSpacing`](nbtArrayBracketSpacing)
-- 🎨 [`nbtArrayCommaSpacing`](nbtArrayCommaSpacing)
-- 🎨 [`nbtArraySemicolonSpacing`](nbtArraySemicolonSpacing)
-- 🎨 [`nbtArrayTrailingComma`](nbtArrayTrailingComma)
-- 🎨 [`nbtByteSuffix`](nbtByteSuffix)
-- 🎨 [`nbtCompoundBracketSpacing`](nbtCompoundBracketSpacing)
-- 🎨 [`nbtCompoundColonSpacing`](nbtCompoundColonSpacing)
-- 🎨 [`nbtCompoundCommaSpacing`](nbtCompoundCommaSpacing)
-- 🎨 [`nbtCompoundTrailingComma`](nbtCompoundTrailingComma)
-- 🎨 [`nbtDoubleOmitSuffix`](nbtDoubleOmitSuffix)
-- 🎨 [`nbtDoubleSuffix`](nbtDoubleSuffix)
-- 🎨 [`nbtFloatSuffix`](nbtFloatSuffix)
-- 🎨 [`nbtListBracketSpacing`](nbtListBracketSpacing)
-- 🎨 [`nbtListCommaSpacing`](nbtListCommaSpacing)
-- 🎨 [`nbtListTrailingComma`](nbtListTrailingComma)
-- 🎨 [`nbtLongSuffix`](nbtLongSuffix)
-- 🎨 [`nbtShortSuffix`](nbtShortSuffix)
-- 🎨 [`selectorBracketSpacing`](selectorBracketSpacing)
-- 🎨 [`selectorCommaSpacing`](selectorCommaSpacing)
-- 🎨 [`selectorEqualSpacing`](selectorEqualSpacing)
-- 🎨 [`selectorTrailingComma`](selectorTrailingComma)
-- 🎨 [`timeOmitTickUnit`](timeOmitTickUnit)
+- 🎨 [`blockStateBracketSpacing`](blockStateBracketSpacing) ⚠️
+- 🎨 [`blockStateCommaSpacing`](blockStateCommaSpacing) ⚠️
+- 🎨 [`blockStateEqualSpacing`](blockStateEqualSpacing) ⚠️
+- 🎨 [`blockStateTrailingComma`](blockStateTrailingComma) ⚠️
+- 🎨 [`eol`](eol) ⚠️
+- 🎨 [`nbtArrayBracketSpacing`](nbtArrayBracketSpacing) ⚠️
+- 🎨 [`nbtArrayCommaSpacing`](nbtArrayCommaSpacing) ⚠️
+- 🎨 [`nbtArraySemicolonSpacing`](nbtArraySemicolonSpacing) ⚠️
+- 🎨 [`nbtArrayTrailingComma`](nbtArrayTrailingComma) ⚠️
+- 🎨 [`nbtByteSuffix`](nbtByteSuffix) ⚠️
+- 🎨 [`nbtCompoundBracketSpacing`](nbtCompoundBracketSpacing) ⚠️
+- 🎨 [`nbtCompoundColonSpacing`](nbtCompoundColonSpacing) ⚠️
+- 🎨 [`nbtCompoundCommaSpacing`](nbtCompoundCommaSpacing) ⚠️
+- 🎨 [`nbtCompoundTrailingComma`](nbtCompoundTrailingComma) ⚠️
+- 🎨 [`nbtDoubleOmitSuffix`](nbtDoubleOmitSuffix) ⚠️
+- 🎨 [`nbtDoubleSuffix`](nbtDoubleSuffix) ⚠️
+- 🎨 [`nbtFloatSuffix`](nbtFloatSuffix) ⚠️
+- 🎨 [`nbtListBracketSpacing`](nbtListBracketSpacing) ⚠️
+- 🎨 [`nbtListCommaSpacing`](nbtListCommaSpacing) ⚠️
+- 🎨 [`nbtListTrailingComma`](nbtListTrailingComma) ⚠️
+- 🎨 [`nbtLongSuffix`](nbtLongSuffix) ⚠️
+- 🎨 [`nbtShortSuffix`](nbtShortSuffix) ⚠️
+- 🎨 [`selectorBracketSpacing`](selectorBracketSpacing) ⚠️
+- 🎨 [`selectorCommaSpacing`](selectorCommaSpacing) ⚠️
+- 🎨 [`selectorEqualSpacing`](selectorEqualSpacing) ⚠️
+- 🎨 [`selectorTrailingComma`](selectorTrailingComma) ⚠️
+- 🎨 [`timeOmitTickUnit`](timeOmitTickUnit) ⚠️
 
 # ⚠️ 診断ルール
 
