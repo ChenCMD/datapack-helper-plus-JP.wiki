@@ -5,37 +5,37 @@
 
 これらのルールは、一貫性を保つためにfunctionをフォーマットするときに使用されます。
 
-- 🎨 [`blockStateBracketSpacing`](blockStateBracketSpacing)
-- 🎨 [`blockStateCommaSpacing`](blockStateCommaSpacing)
-- 🎨 [`blockStateEqualSpacing`](blockStateEqualSpacing)
-- 🎨 [`blockStateTrailingComma`](blockStateTrailingComma)
-- 🎨 [`eol`](eol)
-- 🎨 [`nbtArrayBracketSpacing`](nbtArrayBracketSpacing)
-- 🎨 [`nbtArrayCommaSpacing`](nbtArrayCommaSpacing)
-- 🎨 [`nbtArraySemicolonSpacing`](nbtArraySemicolonSpacing)
-- 🎨 [`nbtArrayTrailingComma`](nbtArrayTrailingComma)
-- 🎨 [`nbtByteSuffix`](nbtByteSuffix)
-- 🎨 [`nbtCompoundBracketSpacing`](nbtCompoundBracketSpacing)
-- 🎨 [`nbtCompoundColonSpacing`](nbtCompoundColonSpacing)
-- 🎨 [`nbtCompoundCommaSpacing`](nbtCompoundCommaSpacing)
-- 🎨 [`nbtCompoundTrailingComma`](nbtCompoundTrailingComma)
-- 🎨 [`nbtDoubleOmitSuffix`](nbtDoubleOmitSuffix)
-- 🎨 [`nbtDoubleSuffix`](nbtDoubleSuffix)
-- 🎨 [`nbtFloatSuffix`](nbtFloatSuffix)
-- 🎨 [`nbtListBracketSpacing`](nbtListBracketSpacing)
-- 🎨 [`nbtListCommaSpacing`](nbtListCommaSpacing)
-- 🎨 [`nbtListTrailingComma`](nbtListTrailingComma)
-- 🎨 [`nbtLongSuffix`](nbtLongSuffix)
-- 🎨 [`nbtShortSuffix`](nbtShortSuffix)
-- 🎨 [`selectorBracketSpacing`](selectorBracketSpacing)
-- 🎨 [`selectorCommaSpacing`](selectorCommaSpacing)
-- 🎨 [`selectorEqualSpacing`](selectorEqualSpacing)
-- 🎨 [`selectorTrailingComma`](selectorTrailingComma)
-- 🎨 [`timeOmitTickUnit`](timeOmitTickUnit)
+- 🎨 [`blockStateBracketSpacing`](blockStateBracketSpacing) ⚠️
+- 🎨 [`blockStateCommaSpacing`](blockStateCommaSpacing) ⚠️
+- 🎨 [`blockStateEqualSpacing`](blockStateEqualSpacing) ⚠️
+- 🎨 [`blockStateTrailingComma`](blockStateTrailingComma) ⚠️
+- 🎨 [`eol`](eol) ⚠️
+- 🎨 [`nbtArrayBracketSpacing`](nbtArrayBracketSpacing) ⚠️
+- 🎨 [`nbtArrayCommaSpacing`](nbtArrayCommaSpacing) ⚠️
+- 🎨 [`nbtArraySemicolonSpacing`](nbtArraySemicolonSpacing) ⚠️
+- 🎨 [`nbtArrayTrailingComma`](nbtArrayTrailingComma) ⚠️
+- 🎨 [`nbtByteSuffix`](nbtByteSuffix) ⚠️
+- 🎨 [`nbtCompoundBracketSpacing`](nbtCompoundBracketSpacing) ⚠️
+- 🎨 [`nbtCompoundColonSpacing`](nbtCompoundColonSpacing) ⚠️
+- 🎨 [`nbtCompoundCommaSpacing`](nbtCompoundCommaSpacing) ⚠️
+- 🎨 [`nbtCompoundTrailingComma`](nbtCompoundTrailingComma) ⚠️
+- 🎨 [`nbtDoubleOmitSuffix`](nbtDoubleOmitSuffix) ⚠️
+- 🎨 [`nbtDoubleSuffix`](nbtDoubleSuffix) ⚠️
+- 🎨 [`nbtFloatSuffix`](nbtFloatSuffix) ⚠️
+- 🎨 [`nbtListBracketSpacing`](nbtListBracketSpacing) ⚠️
+- 🎨 [`nbtListCommaSpacing`](nbtListCommaSpacing) ⚠️
+- 🎨 [`nbtListTrailingComma`](nbtListTrailingComma) ⚠️
+- 🎨 [`nbtLongSuffix`](nbtLongSuffix) ⚠️
+- 🎨 [`nbtShortSuffix`](nbtShortSuffix) ⚠️
+- 🎨 [`selectorBracketSpacing`](selectorBracketSpacing) ⚠️
+- 🎨 [`selectorCommaSpacing`](selectorCommaSpacing) ⚠️
+- 🎨 [`selectorEqualSpacing`](selectorEqualSpacing) ⚠️
+- 🎨 [`selectorTrailingComma`](selectorTrailingComma) ⚠️
+- 🎨 [`timeOmitTickUnit`](timeOmitTickUnit) ⚠️
 
 # ⚠️ 診断ルール
 
-これらのルールは診断の処理に使用されています。いくつかの違反はコードアクションによって自動的に修正が可能です。
+これらのルールは診断の処理に使用されています。いくつかの違反はコードアクションによって自動的に修正することが可能です。
 診断ルールのすべての設定は、最初の要素が重大度を表し、2番目の要素が値を表す配列に入れる必要があります。
 
 ```json
@@ -46,12 +46,12 @@
 
 重大度は、次のいずれかの値になります:
 
-- `hint`: displayed as gray dash lines in VSCode.
-- `information`: displayed as blue lines in VSCode.
-- `warning`: displayed as yellow lines in VSCode.
-- `error`: displayed as red lines in VSCode.
+- `hint`: VSCodeでは灰色の波線として表示されます。
+- `information`: VSCodeでは青色の波線として表示されます。
+- `warning`: VSCodeでは黄色の波線として表示されます。
+- `error`: VSCodeでは赤色の波線として表示されます。
 
-全体のルールに`null`を適用することで、無効化することも可能です。
+ルールに`null`を適用することで、無効化することも可能です。
 
 ```json
 {
