@@ -1,14 +1,14 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Enforce spacing around commas in NBT arrays. No matter what the settings are, spaces after trailing commas are always removed.
+NBT配列のコンマの前後に空白を入れる。設定に関係なく、末尾のコンマの後の空白は常に削除されます。
 
 - (object) Root.
-    - `before`: (number) the number of spaces before the comma.
-    - `after`: (number) the number of spaces after the comma.
+    - `before`: (数値) コンマの前の空白の数。
+    - `after`: (数値) コンマの後の空白の数。
 
-# Examples
+# 例
 
 ## Default
 
@@ -18,12 +18,12 @@ Enforce spacing around commas in NBT arrays. No matter what the settings are, sp
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3]}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0,1,2,3]}
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0 ,1 ,2 ,3]}
@@ -37,12 +37,12 @@ summon minecraft:arrow ~ ~ ~ {Owner: [I; 0 ,1 ,2 ,3]}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0,1,2,3]}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3]}
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0 ,1 ,2 ,3]}
@@ -50,4 +50,4 @@ summon minecraft:arrow ~ ~ ~ {Owner: [I; 0 ,1 ,2 ,3]}
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

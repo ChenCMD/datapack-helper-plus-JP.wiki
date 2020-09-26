@@ -1,13 +1,13 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Enforce the suffix of NBT byte tags.
+byte型タグの接尾辞を指定する。
 
 - (`"b"`)
 - (`"B"`)
 
-# Examples
+# 例
 
 ## Default
 
@@ -17,12 +17,12 @@ Enforce the suffix of NBT byte tags.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1B}
 ```
@@ -35,16 +35,16 @@ summon minecraft:armor_stand ~ ~ ~ {Invisible: 1B}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1B}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

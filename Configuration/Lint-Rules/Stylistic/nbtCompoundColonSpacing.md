@@ -1,14 +1,15 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
+NBTのCompoundのコロンの前後に空白を入れる。
 Enforce spacing around colons in NBT compounds.
 
-- (object) Root.
-    - `before`: (number) the number of spaces before the colon.
-    - `after`: (number) the number of spaces after the colon.
+- (object) Root.コロンの前の空白の数
+    - `before`: (数値)コロンの後の空白の数n.
+    - `after`: (数値) the number of spaces after the colon.
 
-# Examples
+# 例
 
 ## Default
 
@@ -18,12 +19,12 @@ Enforce spacing around colons in NBT compounds.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible:1b}
 summon minecraft:armor_stand ~ ~ ~ {Invisible : 1b}
@@ -37,12 +38,12 @@ summon minecraft:armor_stand ~ ~ ~ {Invisible : 1b}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible:1b}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Invisible: 1b}
 summon minecraft:armor_stand ~ ~ ~ {Invisible : 1b}
@@ -50,4 +51,4 @@ summon minecraft:armor_stand ~ ~ ~ {Invisible : 1b}
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

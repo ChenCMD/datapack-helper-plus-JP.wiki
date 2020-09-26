@@ -1,14 +1,14 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Enforce spacing around equal signs in entity selectors.
+セレクター内の等号の前後に空白を入れる。
 
 - (object) Root.
-    - `before`: (number) the number of spaces before the equal sign.
-    - `after`: (number) the number of spaces after the equal sign.
+    - `before`: (数値) 等号の前の空白の数。
+    - `after`: (数値) 等号の後の空白の数。
 
-# Examples
+# 例
 
 ## Default
 
@@ -18,12 +18,12 @@ Enforce spacing around equal signs in entity selectors.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 kill @e[type=!minecraft:player]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 kill @e[type= !minecraft:player]
 kill @e[type = !minecraft:player]
@@ -37,12 +37,12 @@ kill @e[type = !minecraft:player]
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 kill @e[type = !minecraft:player]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 kill @e[type=!minecraft:player]
 kill @e[type= !minecraft:player]
@@ -50,4 +50,4 @@ kill @e[type= !minecraft:player]
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

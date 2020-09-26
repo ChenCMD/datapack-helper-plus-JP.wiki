@@ -1,13 +1,13 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Enforce the suffix of NBT short tags.
+short型NBTの接尾辞を指定する。
 
 - (`"s"`)
 - (`"S"`)
 
-# Examples
+# 例
 
 ## Default
 
@@ -17,12 +17,12 @@ Enforce the suffix of NBT short tags.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Fire: 32767s}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Fire: 32767S}
 ```
@@ -35,16 +35,16 @@ summon minecraft:armor_stand ~ ~ ~ {Fire: 32767S}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Fire: 32767S}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:armor_stand ~ ~ ~ {Fire: 32767s}
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

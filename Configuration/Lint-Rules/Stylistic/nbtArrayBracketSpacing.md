@@ -1,15 +1,15 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Enforce spacing inside the square brackets of NBT arrays.
+NBT配列の角括弧内に空白を入れる。
 
 - (object) Root.
-    - `inside`: (number) the number of spaces inside _each_ bracket.
-    - `zeroValue`: (number) Optional. The number of spaces inside _each_ bracket if the NBT array is empty (`[X;]`). The same number as `inside` will be used if this is not specified.
-    - `oneValue`: (number) Optional. The number of spaces inside _each_ bracket if the NBT array has exact one value. The same number as `inside` will be used if this is not specified.
+    - `inside`: (数値) 角括弧内の空白の数。
+    - `zeroValue`: (数値) 任意。括弧内のNBTが空(`[X;]`)である場合の空白の数。指定されていない場合は`inside`と同じ数値を使用する。
+    - `oneValue`: (数値) 任意。NBTの値が1つのみの場合の括弧内の空白の数。指定されていない場合は`inside`と同じ数値を使用する。
 
-# Examples
+# 例
 
 ## Default
 
@@ -19,13 +19,13 @@ Enforce spacing inside the square brackets of NBT arrays.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I;]}
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3]}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; ]}
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3 ]}
@@ -39,13 +39,13 @@ summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3 ]}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I;]}
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3 ]}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; ]}
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3]}
@@ -53,4 +53,4 @@ summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3]}
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

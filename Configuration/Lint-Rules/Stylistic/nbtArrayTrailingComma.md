@@ -1,12 +1,12 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Whether there should be a trailing comma after the last number in NBT arrays or not.
+NBT配列の最後の数値の末尾のコンマを付けるかどうか。
 
 - (boolean)
 
-# Examples
+# 例
 
 ## Default
 
@@ -16,12 +16,12 @@ Whether there should be a trailing comma after the last number in NBT arrays or 
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3]}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3,]}
 ```
@@ -34,16 +34,16 @@ summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3,]}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3,]}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3]}
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

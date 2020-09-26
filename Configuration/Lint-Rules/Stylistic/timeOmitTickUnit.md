@@ -1,12 +1,13 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
 Whether or not to omit the tick units of time arguments.
+可能であれば、tickの単位を省略するかどうか。
 
 - (boolean)
 
-# Examples
+# 例
 
 ## Default
 
@@ -16,12 +17,12 @@ Whether or not to omit the tick units of time arguments.
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 schedule function spgoding:test 1t
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 schedule function spgoding:test 1
 ```
@@ -34,16 +35,16 @@ schedule function spgoding:test 1
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 schedule function spgoding:test 1
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 schedule function spgoding:test 1t
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

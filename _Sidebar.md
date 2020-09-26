@@ -1,8 +1,8 @@
 * [Home](Home)
 * 機能
-    * [アクセス修飾子](Access-Modifiers) ⚠️
+    * [アクセス修飾子](Access-Modifiers)
     * [コードアクション](Code-Actions)
-    * [IMP-Doc](IMP-Doc) ⚠️
+    * [IMP-Doc](IMP-Doc) 
     * [セマンティックカラーリング](Semantic-Coloring)
     * [`#alias`コメント](Alias-Comment)
     * [`#declare`コメント](Declare-Comment)

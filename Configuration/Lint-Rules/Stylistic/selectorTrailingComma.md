@@ -1,12 +1,12 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Whether there should be a trailing comma after the last key-value pair in entity selectors or not.
+セレクターの最後の数値の末尾のコンマを付けるかどうか。
 
 - (boolean)
 
-# Examples
+# 例
 
 ## Default
 
@@ -16,12 +16,12 @@ Whether there should be a trailing comma after the last key-value pair in entity
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 kill @e[type=!minecraft:player,tag=foo]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 kill @e[type=!minecraft:player,tag=foo,]
 ```
@@ -34,16 +34,16 @@ kill @e[type=!minecraft:player,tag=foo,]
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 kill @e[type=!minecraft:player,tag=foo,]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 kill @e[type=!minecraft:player,tag=foo]
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

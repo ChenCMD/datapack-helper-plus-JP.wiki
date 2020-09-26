@@ -1,13 +1,13 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Enforce spacing after semicolons in NBT arrays. No matter what the setting is, spaces after the semicolon are always removed if the array is empty.
+NBT配列のセミコロンの後にスペースを強制する。設定に関係なく、配列が空の場合は、セミコロンの後のスペースは常に削除されます。
 
 - (object) Root.
-    - `after`: (number) the number of spaces after the semicolon.
+    - `after`: (数値) セミコロンの後の空白の数。
 
-# Examples
+# 例
 
 ## Default
 
@@ -17,12 +17,12 @@ Enforce spacing after semicolons in NBT arrays. No matter what the setting is, s
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3]}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I;0, 1, 2, 3]}
 ```
@@ -35,16 +35,16 @@ summon minecraft:arrow ~ ~ ~ {Owner: [I;0, 1, 2, 3]}
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I;0, 1, 2, 3]}
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 summon minecraft:arrow ~ ~ ~ {Owner: [I; 0, 1, 2, 3]}
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

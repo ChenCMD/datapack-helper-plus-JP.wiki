@@ -1,12 +1,12 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Whether there should be a trailing comma after the last key-value pair in block states or not.
+blockstate内の最後のキーと値のペアの末尾のコンマを置くかどうか。
 
 - (boolean)
 
-# Examples
+# 例
 
 ## Default
 
@@ -16,13 +16,13 @@ Whether there should be a trailing comma after the last key-value pair in block 
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 setblock ~ ~ ~ minecraft:stone_button[]
 setblock ~ ~ ~ minecraft:stone_button[face=ceiling]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 setblock ~ ~ ~ minecraft:stone_button[face=ceiling,]
 ```
@@ -35,17 +35,17 @@ setblock ~ ~ ~ minecraft:stone_button[face=ceiling,]
 }
 ```
 
-### 👍 Good
+### 👍 良い例
 ```mcfunction
 setblock ~ ~ ~ minecraft:stone_button[]
 setblock ~ ~ ~ minecraft:stone_button[face=ceiling,]
 ```
 
-### 👎 Bad
+### 👎 悪い例
 ```mcfunction
 setblock ~ ~ ~ minecraft:stone_button[face=ceiling]
 ```
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。

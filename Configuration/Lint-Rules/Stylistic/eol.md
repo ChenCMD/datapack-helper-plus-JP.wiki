@@ -1,14 +1,14 @@
-# Rule Details
+# ルールの詳細
 
-🎨 **Stylistic**: this is a stylistic rule used by the formatting feature.
+🎨 **Stylistic**: これは、フォーマッティングで使用されるスタイル規則です。
 
-Enforce the end of line (EOL) character in `mcfunction` files.
+`mcfunction`ファイルの行末文字 (EOL) を指定。
 
-- (`"auto"`): use platform-specific EOL characters.
-- (`"CRLF"`): use `\r\n` as the EOL character.
-- (`"LF"`): use `\n` as the EOL character.
+- (`"auto"`):プラットフォーム固有のEOL文字を使用。
+- (`"CRLF"`): `\r\n`をEOLとして使用。
+- (`"LF"`): `\n`をEOLとして使用。
 
-# Examples
+# 例
 
 ## Default
 
@@ -36,4 +36,4 @@ Enforce the end of line (EOL) character in `mcfunction` files.
 
 # History
 
-This rule was introduced in DHP [2.0.0](https://github.com/SPGoding/datapack-language-server/wiki/Release-Notes-2.0.0).
+このルールはDHP [2.0.0](Release-Notes-2.0.0)で実装されました。
