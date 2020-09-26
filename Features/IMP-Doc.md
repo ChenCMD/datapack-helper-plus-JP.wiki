@@ -23,7 +23,7 @@ IMP-Docの説明の中で、MarkDownシンタックスを使用することが�
 
 IMP-Doc内のほとんどのAnnotationは、DHPではまだ特別な意味を持ってません。徐々にこれらのサポートを提供していく予定です。
 
-既に特別な意味を持つのは、`@api`, `@public`, `@within`です。DHP内のリソースの可視性を変更するために使用されます。詳細は、[Access Modifier](Access-Modifier)を参照してください。
+既に特別な意味を持つのは、`@api`, `@public`, `@within`です。DHP内のリソースのアクセスを変更するために使用されます。詳細は、[Access Modifier](Access-Modifier)を参照してください。
 
 IMP-Docによって提案されるAnottationのいくつかにはパラメーターが必要です。
 例えばfunctionの全てのスコア入力をリスト化する`@input score <name> <objective> [description]`

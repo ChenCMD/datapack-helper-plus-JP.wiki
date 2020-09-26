@@ -6,25 +6,25 @@
 これらの修飾子は、ゲーム内の動作には影響**しません。** 実際には、どこでも"Private"なリソースを実行できます。
 
 - [`@within`](#within)
-  - [Syntax](#syntax)
-    - [File Type](#file-type)
+  - [シンタックス](#シンタックス)
+    - [ファイルの種類](#file-type)
     - [名前空間IDパターン](#namespaced-id-pattern)
-  - [Examples](#examples)
+  - [例](#例)
 - [`@private`](#private)
-  - [Syntax](#syntax-1)
-  - [Examples](#examples-1)
+  - [シンタックス](#シンタックス-1)
+  - [例](#例-1)
 - [`@internal`](#internal)
-  - [Syntax](#syntax-2)
-  - [Examples](#examples-2)
-- [`@public` and `@api`](#public-and-api)
-  - [Syntax](#syntax-3)
-  - [Examples](#examples-3)
-- [Default Visibility Config](#default-visibility-config)
-- [Strict Check Configs](#strict-check-configs)
+  - [シンタックス](#シンタックス-2)
+  - [例](#例-2)
+- [`@public`と`@api`](#`@public`と`@api`)
+  - [シンタックス](#シンタックス-3)
+  - [例](#例-3)
+- [デフォルトのアクセス修飾子](#デフォルトのアクセス修飾子)
+- [厳密なチェック構成](#厳密なチェック構成)
 
 # `@within`
 
-このリソースの可視性を、名前空間IDパターンに一致する特定のファイルに制限します。
+このリソースへのアクセスを、名前空間IDパターンに一致する特定のファイルに制限します。
 
 ## シンタックス
 - `within <id: 名前空間IDパターン>`
@@ -81,9 +81,9 @@
 
 # `@private`
 
-このリソースの可視性を現在のファイルに制限します。
+このリソースへのアクセスを現在のファイルに制限します。
 
-## Syntax
+## シンタックス
 
 - `@private`
 
@@ -102,9 +102,9 @@ scoreboard objectives add foo dummy
 
 # `@internal`
 
-このリソースの可視性を、現在のファイルと同じ名前空間と既定の名前空間 (`minecraft`) に制限します。
+このリソースへのアクセスを、現在のファイルと同じ名前空間と既定の名前空間 (`minecraft`) に制限します。
 
-## Syntax
+## シンタックス
 
 - `@internal`
 
@@ -122,11 +122,11 @@ scoreboard objectives add foo dummy
 #   minecraft:**
 ```
 
-# `@public` and `@api`
+# `@public`と`@api`
 
-このリソースの可視性に制限はありません。
+このリソースへのアクセスに制限はありません。
 
-## Syntax
+## シンタックス
 
 - `@public`
 - `@api`
@@ -143,7 +143,7 @@ scoreboard objectives add foo dummy
 # @within **
 ```
 
-# デフォルトの可視性に制限はありません。
+# デフォルトのアクセス修飾子
 
 構成内のリソースのデフォルト表示を変更できます。詳しくは[`datapack.env.defaultVisibility`](Env-Options#defaultvisibility)を参照のこと。
 
