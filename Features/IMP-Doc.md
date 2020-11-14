@@ -17,7 +17,7 @@ DHPが提供するIMP-Docサポートは、 [Interoperable Module Protocol Docum
 
 # DHPの実装
 
-IMP-Docの説明の中で、MarkDownシンタックスを使用することが可能です。
+IMP-Docの説明の中で、MarkDown構文を使用することが可能です。
 
 ## Annotation
 
@@ -28,7 +28,7 @@ IMP-Doc内のほとんどのAnnotationは、DHPではまだ特別な意味を持
 IMP-Docによって提案されるAnottationのいくつかにはパラメーターが必要です。
 例えばfunctionの全てのスコア入力をリスト化する`@input score <name> <objective> [description]`
 DHPの実装では、Annotationの異なるパラメーターを分離するには、任意の数のスペースが必要です。
-そしてインデント(2つ以上のスペース)によって新しい行に変えます。
+また、インデント(2つ以上のスペース)を入れることで改行することも可能です。
 
 たとえば、次のコメントはすべて問題なく動作し、DHPにおいてはどれも同じ意味となります。
 
@@ -106,9 +106,7 @@ IMP-Docの後のコマンドの前にインデント(2つ以上のスペース)�
 
 # 参考文献
 
-See [Access Modifiers](Access-Modifiers) to learn about how to use access modifier annotations to limit the
-visual scope of resources.
-アクセス修飾子の注釈を使用してリソースの視覚的な範囲を制限する方法については、[アクセス修飾子](アクセス修飾子) を参照してください。
+アクセス修飾子の注釈を使用してリソースの視覚的な範囲を制限する方法については、[アクセス修飾子](Access-Modifiers) を参照してください。
 
 #参照
 
