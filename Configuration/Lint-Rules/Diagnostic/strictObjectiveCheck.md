@@ -2,7 +2,7 @@
 
 ⚠️ **Diagnostic**: これは、校閲機能によって使用される校閲ルールです。
 
-レジストリ内に存在していないscoreboard objectに対して警告を表示する。
+未定義のscoreboard objectに対して警告を表示する。
 
 - (`true`)
 
