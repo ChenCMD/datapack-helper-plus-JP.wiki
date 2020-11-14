@@ -7,7 +7,7 @@ NBTのCompoundの波括弧内に空白を入れる。
 - (object) Root.
     - `inside`: (数値) 括弧内の空白の数。
     - `zeroValue`: (数値) 任意。括弧内のNBTのCompoundが空(`{}`)である場合の空白の数。
-    - `oneValue`: (数値) 任意。括弧内のNBTのCompoundが1つのみの場合の括弧内の空白の数。指定されていない場合は`inside`と同じ数値を使用する。
+    - `oneValue`: (数値) 任意。括弧内のNBTのCompoundが1つのみの場合の括弧内の空白の数。指定されていない場合は`inside`と同じ数値を使用します。
 
 # 例
 

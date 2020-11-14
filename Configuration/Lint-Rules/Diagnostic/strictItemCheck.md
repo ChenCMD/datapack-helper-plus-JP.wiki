@@ -4,8 +4,8 @@
 
 Show diagnostics for items that don't exist in the registry.
 
-- (`"always"`): 不明なIDに対して警告する。
-- (`"only-default-namespace"`):デフォルトのネームスペース(`minecraft`)以下の不明なIDに対してのみ警告する。
+- (`"always"`): 不明なIDに対して警告します。
+- (`"only-default-namespace"`):デフォルトのネームスペース(`minecraft`)以下の不明なIDに対してのみ警告します。
 
 # 例
 

@@ -4,7 +4,7 @@
 
 🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-NBTの値の型を確認する。
+NBTの値の型を確認します。
 
 - (`"strictly"`): NBT値のタイプは、**正確**に一致する必要があります。
 - (`"loosely"`): bytes、shorts、longs、floats、doublesは、NBT述部にない限り、整数として書き込むことができます。

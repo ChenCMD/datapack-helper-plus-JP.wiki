@@ -4,7 +4,7 @@
 
 🔧 **Fixable**: これは、校閲機能によって使用される校閲ルールです。
 
-NBTPathのキーの引用符の種類を強制する。 バグ[(MC-175504)](https://bugs.mojang.com/browse/MC-175504)が存在するため、NBTPathのキーには一重引用符を使用しないでください。
+NBTPathのキーの引用符の種類を強制します。 バグ[(MC-175504)](https://bugs.mojang.com/browse/MC-175504)が存在するため、NBTPathのキーには一重引用符を使用しないでください。
 
 - (`"always single"`): 常に一重引用符を使用する (`'`).
 - (`"always double"`): 常に二重引用符を使用する (`"`).
