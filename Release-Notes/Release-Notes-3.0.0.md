@@ -483,7 +483,7 @@ that don't have the required amount of tags in it.
 }
 ```
 
-#### 無効化
+#### Disable
 
 ```json
 {
