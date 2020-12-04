@@ -6,7 +6,7 @@
         * [セマンティックトークン修飾子](#セマンティックトークン修飾子)
      * [推奨されるデフォルトスタイル](#推奨されるデフォルトスタイル)
 * [FAQ](#FAQ)
-    * [Q: 私はVSCodeを使っているのですが、mcfunctionへのシンタックスハイライトを行うArcensoth氏の'language-mcfunction'はまだ使用可能ですか？](#Q:-私はVSCodeを使っているのですが、mcfunctionへのシンタックスハイライトを行うArcensoth氏の'language-mcfunction'はまだ使用可能ですか？)
+    * [Q: 私はVSCodeを使っているのですが、mcfunctionへのシンタックスハイライトを行うArcensoth氏の'language-mcfunction'はまだ使用可能ですか？](#q-私はvscodeを使っているのですがmcfunctionへのシンタックスハイライトを行うarcensoth氏のlanguage-mcfunctionはまだ使用可能ですか)
     * [Q: 私はVSCodeを使っているのですが、色のカスタムはできますか？デフォルトの色はちょっと](#Q:-私はVSCodeを使っているのですが、色のカスタムはできますか？デフォルトの色はちょっと)
     * [Q: セマンティックカラーリングをオフにできますか？](#Q:-セマンティックカラーリングをオフにできますか？)
 * [History](#History)
